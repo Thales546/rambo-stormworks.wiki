@@ -1,7 +1,7 @@
 Welcome to the StormworksPhysicsOverhaul wiki!
 
 ### You can;
-Join [text](https://discord.gg/DSMWtpKgYH)
+Join [Discord](https://discord.gg/DSMWtpKgYH)
 
 ### Physics Overhaul mod for Stormworks aims to improve physics in Stormworks by;
 - reducing air and water drag,

@@ -7,7 +7,7 @@ A modular engine with four small cylinders and a rotor is capable of lifting 500
 
 <img src="https://github.com/user-attachments/assets/8c0123fc-bf18-43ba-8fd3-c3ed52a70102" align="left" width="400" />
 
-### Characters
+### Character
 NPCs and the player character weigh 50 mass. Yes, this is lightweight compared to an average human, but it is still far closer to 1 mass = 1 kg than to 1 mass = 10 kg.
 
 ### Drag

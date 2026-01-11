@@ -18,4 +18,4 @@ Weight (armor) block now has a mass of 50 mass, representing a similar relative 
 <img src="https://github.com/user-attachments/assets/4b506c6d-50cc-4ca6-8f17-887b05814496" align="left" width="100" />
 
 
-Also there is now a 1000 mass weight block called Static Block which was deprecated. It is not a new component but reutilization of a deprecated one. It can be useful for large ships and its default mass is 1.
+Also there is now a 1000 mass weight block called Static Block which was deprecated. It is not a new component but reutilization of a deprecated one. It can be useful for large ships and its default mass is 1. This is currently experimental, if it creates problems I may remove it.

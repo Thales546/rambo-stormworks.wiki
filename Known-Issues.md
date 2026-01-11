@@ -14,5 +14,5 @@ The mass of fluids in prefab fluid tanks does not change by modding. To bring th
 ### Gasses in custom tanks
 Gas mass in custom tanks is zero while gas has mass in prefab gas tanks.
 
-### Hidden mass
+### Hidden mass of components
 Many components have hidden mass that is neither shown in the editor nor included in the total vehicle mass. See [Hidden Mass of Components](https://steamcommunity.com/sharedfiles/filedetails/?id=3151175220) for details.

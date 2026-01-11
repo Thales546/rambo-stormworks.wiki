@@ -9,9 +9,9 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 
 **Other key notes**;
 - Uses only stock components; no new ones are added.
-- No vehicle-breaking incompatibilities with existing builds. You can safely load and run your vehicles with or without the mod, though they will likely require small or major changes. If you are lucky or the vehicle is well made, it may even work without any changes.
+- No vehicle-breaking incompatibilities with existing builds. You can load and run your vehicles with or without the mod, though they will likely require small or major changes. If you are lucky or the vehicle is well made, it may even work without any changes.
 - Expect new challenges: no more featherweight payloads, fuel and powerplants.
-- Includes cosmetic changes such as additional paintable surfaces, few sound and mesh improvements.
+- Also includes cosmetic changes such as additional paintable surfaces, few sound and mesh improvements.
 - It is currently work in progress.
 
 ![GooseCompare](https://github.com/user-attachments/assets/0ab5769f-1d9d-44e1-aa93-f0ac6ea53a4c)

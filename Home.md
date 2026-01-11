@@ -18,7 +18,7 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 - **It is currently work in progress.**
 
 **Below image is comparing a seaplane on water which has 5-10x times higher buoyancy:**
-![GooseCompare](https://github.com/user-attachments/assets/0ab5769f-1d9d-44e1-aa93-f0ac6ea53a4c)
+![GooseCompare](https://github.com/user-attachments/assets/013e22c4-ddc2-4ae1-be21-d7b889ee25da)
 
 ### Is Physics Overhaul right for me?
 If you design vehicles primarily for looks, extreme power, or unrealistically high thrust-to-weight ratios, and you don’t mind vehicles achieving hundreds of kilometers of range due to very low vehicle, fuel and payload mass, then this mod is probably not for you.	

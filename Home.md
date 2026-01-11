@@ -1,5 +1,7 @@
 Welcome to the StormworksPhysicsOverhaul wiki!
 
+## It is currently work in progress.
+
 - Get [Stormworks Physics Overhaul](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) mod
 - Join [Discord](https://discord.gg/DSMWtpKgYH)
 
@@ -15,7 +17,6 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 - No vehicle-breaking incompatibilities with existing builds. You can load and run your vehicles with or without the mod, though they will likely require small or major changes. If you are lucky or the vehicle is well made, it may even work without any changes.
 - Expect new challenges: no more featherweight payloads, fuel and powerplants.
 - Also includes cosmetic changes such as additional paintable surfaces, few sound and mesh improvements.
-- **It is currently work in progress.**
 
 **Below image is comparing a seaplane on water which has 5-10x times higher buoyancy:**
 ![GooseCompare](https://github.com/user-attachments/assets/013e22c4-ddc2-4ae1-be21-d7b889ee25da)

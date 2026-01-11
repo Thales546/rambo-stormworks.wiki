@@ -5,7 +5,7 @@
 ### Jet engine
 I would like to nerf jet engine, if you know there is a way let me know.
 
-### Wheels and Tank Drive Wheels
+### Wheels and tank drive wheels
 Increasing mass of wheels is making them too hard to accelerate. So their masses are not as high as should be.
 
 ### Prefab fluid tanks

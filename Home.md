@@ -6,3 +6,10 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 - adding & improving buoyancy surfaces on basic blocks and some other components,
 - increasing the mass of some components while decreasing some others to more reasonable levels,
 - nerfing propulsion.
+
+Other key notes;
+- Uses only stock components; no new ones are added.
+- No vehicle-breaking incompatibilities with existing builds. You can safely load and run your vehicles with or without the mod, though they will likely require small or major changes. If you are lucky or the vehicle is well made, it may even work without any changes.
+- Expect new challenges: no more featherweight payloads, fuel and powerplants.
+- Includes cosmetic changes such as additional paintable surfaces, few sound and mesh improvements.
+- It is currently work in progress

@@ -1,5 +1,5 @@
 ### Buoyancy Surfaces
-Basic blocks (other than 1x1s) with new surfaces have better buoyancy and significantly less drag. This also means that if their top faces ared used in enclosed volumes, capacity of that volume is going to be shrinked.
+Basic blocks (other than 1x1s) with new buoyancy surfaces have better buoyancy and significantly less drag. This also means that if their top faces ared used in enclosed volumes, capacity of that volume is going to be shrinked.
 
 ![basicblocks](https://github.com/user-attachments/assets/2eea5048-772b-480a-b427-709573f0fc11)
 

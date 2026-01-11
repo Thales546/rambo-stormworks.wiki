@@ -16,3 +16,8 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 
 **Below image is comparing a seaplane on water which has 5-10x times higher buoyancy:**
 ![GooseCompare](https://github.com/user-attachments/assets/0ab5769f-1d9d-44e1-aa93-f0ac6ea53a4c)
+
+### Is Physics Overhaul right for me?
+If you design vehicles primarily for looks, extreme power, or unrealistically high thrust-to-weight ratios, and you don’t mind vehicles achieving hundreds of kilometers of range due to very low vehicle, fuel and payload mass, then this mod is probably not for you.	
+
+However, if you understand why fuel tanks should be placed close to the center of mass, have a basic grasp of how the center of thrust, drag, and lift affect vehicle behavior, are aware of the limitations of Stormworks’ sub-body and sealing surfaces, and want to challenge yourself with nerfed propulsion, then yes, this mod is for you.

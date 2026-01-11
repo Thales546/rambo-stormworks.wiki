@@ -20,4 +20,6 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 ### Is Physics Overhaul right for me?
 If you design vehicles primarily for looks, extreme power, or unrealistically high thrust-to-weight ratios, and you don’t mind vehicles achieving hundreds of kilometers of range due to very low vehicle, fuel and payload mass, then this mod is probably not for you.	
 
-However, if you understand why fuel tanks should be placed close to the center of mass, have a basic grasp of how the center of thrust, drag, and lift affect vehicle behavior, are aware of the limitations of Stormworks’ sub-body and sealing surfaces, and want to challenge yourself with nerfed propulsion, then yes, this mod is for you.
+However, if you have a basic grasp of how wet and dry center of mass, center of thrust, drag, and lift affect vehicle behavior, are aware of the limitations of Stormworks’ sub-body and sealing surfaces, and want to challenge yourself with nerfed propulsion, then yes, this mod is for you.
+
+With this mod ships can achive natural stability by adding ballast or weight blocks under the hull without the need of high draft. Amphibious vehicles like seaplanes can float without huge body or floats. Vehicle shape and sealed interior makes much more impact on air and water drag thanks to the improved buoyancy surfaces to basic blocks.

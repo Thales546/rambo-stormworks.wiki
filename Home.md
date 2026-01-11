@@ -14,6 +14,5 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 - Also includes cosmetic changes such as additional paintable surfaces, few sound and mesh improvements.
 - It is currently work in progress.
 
-
 **Below image is comparing a seaplane on water which has 5-10x times higher buoyancy:**
 ![GooseCompare](https://github.com/user-attachments/assets/0ab5769f-1d9d-44e1-aa93-f0ac6ea53a4c)

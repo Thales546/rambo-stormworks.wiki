@@ -11,4 +11,4 @@ A modular engine with four small cylinders and a rotor is capable of lifting 500
 NPCs and the player character weigh 50 mass. Yes, this is lightweight compared to an average human, but it is still far closer to 1 mass = 1 kg than to 1 mass = 10 kg.
 
 ### Drag
-When I was working on my old mod (Aviation Parts and …), I made blocks lightweight by assuming 1 mass = 10 kg to help with buoyancy. I later realized that very light vehicles behave more like balloons: they lose momentum very quickly once propulsion stops. Heavier vehicles behave much better.
+When I was working on my old mod (Aviation Parts and Block Overhaul), I made blocks lightweight by assuming 1 mass = 10 kg to help with buoyancy. I later realized that very light vehicles behave more like balloons: they lose momentum very quickly once propulsion stops. Heavier vehicles behave much better.

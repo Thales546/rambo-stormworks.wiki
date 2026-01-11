@@ -1,4 +1,4 @@
-### Why does it change component mass and propulsion instead of being only a physics mod?
+### Why does it change component mass and propulsion instead of being only a game_constants mod?
 Stock vehicles are usually overpowered unless they deliberately built with modest powerplants and weight blocks, which runs counter to challenging design. Overpowered vehicles can reach extreme speeds if there was not extreme drag as well. Therefore, in my opinion, a physics mod for Stormworks needs component mass and propulsion rebalancing to make a meaningful shift toward realism.
 
 ### How is vehicle compatibility?

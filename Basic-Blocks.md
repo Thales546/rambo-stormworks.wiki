@@ -11,3 +11,8 @@ As a result, the mass of basic blocks has been reduced and standardized to 0.25 
 - 1×2 Wedge and 1×2 Pyramid blocks have a mass of 0.5, and so on.
 
 This standardization prevents unoptimized building practices, such as constructing walls from multiple 1×1 wedges instead of cubes simply because they were lighter. It removes the trade-off between lighter builds and better-optimized shapes, encouraging more consistent and optimized building.
+
+### Weight Block(s)
+Weight (armor) block now has a mass of 50 mass, representing a similar relative increase to buoyancy changes and roughly corresponding to ~10 cm of steel armor in real-world terms.
+
+Also there is now a 1000 mass weight block called Static Block which was deprecated. It is not a new component but reutilization of a deprecated one. It can be useful for large ships and its default mass is 1.

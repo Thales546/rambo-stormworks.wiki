@@ -2,7 +2,7 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 
 ## It is currently work in progress.
 
-- Get [Stormworks Physics Overhaul](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) mod
+- Get [Stormworks Physics Overhaul](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) mod (not ready)
 - Join [Discord](https://discord.gg/DSMWtpKgYH)
 
 ### Physics Overhaul mod for Stormworks aims to improve physics in Stormworks by;

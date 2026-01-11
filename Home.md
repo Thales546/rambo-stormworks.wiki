@@ -1,6 +1,6 @@
 Welcome to the StormworksPhysicsOverhaul wiki!
 
-## It is currently work in progress.
+# It is currently work in progress.
 
 - Get [Stormworks Physics Overhaul](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) mod (not ready)
 - Join [Discord](https://discord.gg/DSMWtpKgYH)

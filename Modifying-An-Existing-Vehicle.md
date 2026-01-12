@@ -1,11 +1,5 @@
 This basic guide helps you to modify existing vehicles to use with this mod.
 
-### Dump exploits
-Exploits should be removed from the vehicle;
-- A lot of pivots filling enclosed volume
-- Compact pivot pushing wheels up
-- Negative fin & fuel factor
-
 ### Reduce mass
 If a vehicle becomes too heavy, consider removing unnecessary weight, such as weight blocks or battle cannon barrels. Many components are now heavier overall, while some large ships may be less affected since they are built mostly from basic blocks.
 
@@ -15,4 +9,11 @@ Fuel in custom tanks is now 5× heavier, and the mass of prefab tanks has been i
 ### Check dry and wet center of mass
 The center of mass may shift as a result of the component mass rebalance. Ideally, the wet and dry centers of mass should be close to each other.
 
+### Dump exploits
+Exploits should be removed from the vehicle;
+- A lot of pivots filling enclosed volume
+- Compact pivot pushing wheels up
+- Negative fin & fuel factor
+
 ### Careful with XML editing
+Because vehicle shape is now more important for reducing drag,

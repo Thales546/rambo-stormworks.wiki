@@ -1,7 +1,18 @@
-This basic guide helps you to modify old vehicles to use with this mod.
+This basic guide helps you to modify existing vehicles to use with this mod.
 
-### Reduce Mass
-Remove extra weights (except armor) from the vehicle such as weight blocks or battle cannon barrels. Many components are now heavier. Some large ships may not be too heavy due to being made of mostly basic blocks.
+### Dump exploits
+Exploits should be removed from the vehicle;
+- A lot of pivots filling enclosed volume
+- Compact pivot pushing wheels up
+- Negative fin & fuel factor
 
-### Dump Exploits
-Since the [Buoyancy](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Buoyancy-and-Water-Drag) is now sufficient, old exploits should be removed from 
+### Reduce mass
+If a vehicle becomes too heavy, consider removing unnecessary weight, such as weight blocks or battle cannon barrels. Many components are now heavier overall, while some large ships may be less affected since they are built mostly from basic blocks.
+
+### Reduce fuel amount
+Fuel in custom tanks is now 5× heavier, and the mass of prefab tanks has been increased accordingly. Seriously consider reducing the amount of fuel carried to save weight. The same applies to other fluids that must be carried, such as water for extinguishing forest fires.
+
+### Check dry and wet center of mass
+The center of mass may shift as a result of the component mass rebalance. Ideally, the wet and dry centers of mass should be close to each other.
+
+### Careful with XML editing

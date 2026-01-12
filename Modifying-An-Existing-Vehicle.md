@@ -15,5 +15,5 @@ Exploits should be removed from the vehicle;
 - Compact pivot pushing wheels up
 - Negative fin & fuel factor
 
-### Careful with XML editing
-Because vehicle shape is now more important for reducing drag,
+### Vehicle shape
+Because vehicle shape now plays a bigger role in drag reduction, vehicles with sealed interiors and few or no XML-edited shapes benefit the most.

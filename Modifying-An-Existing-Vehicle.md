@@ -1,7 +1,7 @@
 This basic guide helps you to modify existing vehicles to use with this mod.
 
 ### Reduce mass
-If a vehicle becomes too heavy, consider removing unnecessary weight, such as weight blocks or battle cannon barrels. Many components are now heavier overall, while some large ships may be less affected since they are built mostly from basic blocks.
+If a vehicle becomes too heavy, consider removing unnecessary weight, such as weight blocks or battle cannon barrels if there are any. Many components are now heavier overall, while some large ships may be less affected since they are built mostly from basic blocks.
 
 Keep in mind that seats are heavier because they represent the character/passenger mass. Because characters have mass of only 3 when in seat.
 

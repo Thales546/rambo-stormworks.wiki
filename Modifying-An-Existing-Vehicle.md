@@ -6,6 +6,9 @@ If a vehicle becomes too heavy, consider removing unnecessary weight, such as we
 Keep in mind that seats are heavier because they represent the character/passenger mass. Because characters have mass of only 3 when in seat.
 
 ### Upgrade powerplant
+Because water and air propeller efficiencies are nerfed, vehicles may require more power. Running the engine at higher RPS, adding supercharger to a modular engine or increasing the size of engine are options. Jet Engine and Fluid Jet efficiencies are same because I couldn't change them.
+
+### Wings and control surfaces
 TODO
 
 ### Reduce fuel amount

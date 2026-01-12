@@ -11,7 +11,7 @@ Fuel in custom tanks is now 5× heavier, 1 mass per liter, and the mass of prefa
 ### Check dry and wet center of mass
 The center of mass may shift as a result of the component mass rebalance. Ideally, the wet and dry centers of mass should be close to each other.
 
-### Dump exploits
+### Remove exploits
 Exploits should be removed from the vehicle;
 - A lot of pivots filling enclosed volume
 - Compact pivot pushing wheels up

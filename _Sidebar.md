@@ -8,3 +8,4 @@
 - [**Basic Blocks**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Basic-Blocks)
 ### Guides
 - [**Known Issues**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Known-Issues)
+- [**Modifying An Old Vehicle**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Modifying-An-Old-Vehicle)

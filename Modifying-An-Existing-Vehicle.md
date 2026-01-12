@@ -6,7 +6,7 @@ If a vehicle becomes too heavy, consider removing unnecessary weight, such as we
 Keep in mind that seats are heavier because they represent the character/passenger mass. Because characters have mass of only 3 when in seat.
 
 ### Reduce fuel amount
-Fuel in custom tanks is now 5× heavier, and the mass of prefab tanks has been increased accordingly. Seriously consider reducing the amount of fuel carried to save weight. The same applies to other fluids that must be carried, such as water for extinguishing forest fires.
+Fuel in custom tanks is now 5× heavier, 1 mass per liter, and the mass of prefab tanks has been increased accordingly. Seriously consider reducing the amount of fuel carried to save weight. The same applies to other fluids that must be carried, such as water for extinguishing forest fires.
 
 ### Check dry and wet center of mass
 The center of mass may shift as a result of the component mass rebalance. Ideally, the wet and dry centers of mass should be close to each other.

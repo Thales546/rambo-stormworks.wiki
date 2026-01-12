@@ -17,7 +17,7 @@ Exploits should be removed from the vehicle if there are;
 - Compact pivot pushing wheels up
 - Negative fin & fuel factor
 
-### Vehicle shape
+### Vehicle shape and sealing
 Because vehicle shape now plays a bigger role in drag reduction, vehicles with sealed interiors and few or no XML-edited shapes benefit the most.
 
 ### Buoyancy surface changes

@@ -39,8 +39,5 @@ There are few other components with changed buoyancy surfaces including;
 - Tyres
 - Compact Pilot, Driver and Passenger seats' bottom surfaces
 
-### Voxel shapes
-TODO
-
 ### Cosmetic changes
 See [related page](TODO) for full list of changes.

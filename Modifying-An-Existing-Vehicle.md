@@ -8,11 +8,11 @@ Keep in mind that seats are heavier because they represent the character/passeng
 ### Upgrade powerplant
 Because water and air propeller efficiencies are nerfed, vehicles may require more power. Running the engine at higher RPS, adding supercharger to a modular engine or increasing the size of engine are options. Jet Engine and Fluid Jet efficiencies are same because I couldn't change them.
 
-### Wings and control surfaces
-The effective surface area of wings, control surfaces, and fins has been increased, so you will not need to add more of them to compensate for the increased vehicle mass.
-
 ### Reduce fuel amount
 Fuel in custom tanks is now 5× heavier, 1 mass per liter, and the mass of prefab tanks has been increased accordingly. Seriously consider reducing the amount of fuel carried to save weight. The same applies to other fluids that must be carried, such as water for extinguishing forest fires.
+
+### Wings and control surfaces
+The effective surface area of wings, control surfaces, and fins has been increased, so you will not need to add more of them to compensate for the increased vehicle mass.
 
 ### Check dry and wet center of mass
 The center of mass may shift as a result of the component mass rebalance. Ideally, the wet and dry centers of mass should be close to each other.

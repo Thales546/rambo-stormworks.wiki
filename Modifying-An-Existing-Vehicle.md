@@ -21,9 +21,10 @@ Exploits should be removed from the vehicle;
 Because vehicle shape now plays a bigger role in drag reduction, vehicles with sealed interiors and few or no XML-edited shapes benefit the most.
 
 ### Buoyancy surface changes
-Walls of enclosed volume made of 1x2, 1x4 wedges will shrink. See [Basic Blocks](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Basic-Blocks) for details.
 
-<img src="https://github.com/user-attachments/assets/aee3e693-4b1b-4e5d-9959-80ff12811904" align="left" width="400" />
+<img src="https://github.com/user-attachments/assets/aee3e693-4b1b-4e5d-9959-80ff12811904" align="right" width="400" />
+
+Walls of enclosed volume made of 1x2, 1x4 wedges will shrink. See [Basic Blocks](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Basic-Blocks) for details.
 
 There are few other components with changed buoyancy surfaces including;
 - Wing Section Small

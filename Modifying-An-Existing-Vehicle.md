@@ -36,8 +36,8 @@ There are few other components with changed buoyancy surfaces including;
 - Tyres
 - Compact Pilot, Driver and Passenger seats' bottom surfaces
 
-### Paintable surfaces
-New paintable surfaces added to some components may require paints such as wing sections, control surfaces, some seats.
-
 ### Voxel shapes
 TODO
+
+### Cosmetic changes
+See [related page](TODO) for full list of changes.

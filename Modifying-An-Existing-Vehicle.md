@@ -40,4 +40,4 @@ There are few other components with changed buoyancy surfaces including;
 - Compact Pilot, Driver and Passenger seats' bottom surfaces
 
 ### Cosmetic changes
-See [related page](TODO) for full list of changes.
+See [TODO](TODO) for full list of changes.

@@ -5,6 +5,9 @@ If a vehicle becomes too heavy, consider removing unnecessary weight, such as we
 
 Keep in mind that seats are heavier because they represent the character/passenger mass. Because characters have mass of only 3 when in seat.
 
+### Upgrade powerplant
+TODO
+
 ### Reduce fuel amount
 Fuel in custom tanks is now 5× heavier, 1 mass per liter, and the mass of prefab tanks has been increased accordingly. Seriously consider reducing the amount of fuel carried to save weight. The same applies to other fluids that must be carried, such as water for extinguishing forest fires.
 
@@ -33,6 +36,8 @@ There are few other components with changed buoyancy surfaces including;
 - Tyres
 - Compact Pilot, Driver and Passenger seats' bottom surfaces
 
-
-
 ### Paintable surfaces
+New paintable surfaces added to some components may require paints such as wing sections, control surfaces, some seats.
+
+### Voxel shapes
+TODO

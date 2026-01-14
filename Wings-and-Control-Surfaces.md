@@ -1,9 +1,0 @@
-### Wings
-The lift parameter (rudder_surface_area) has been increased for all wing sections to compensate for the increased mass of most components, and is now proportional to their size.
-- Wing Front Section (Small): 4 to 21
-- Wing Section (Small): 8 to 18
-- Wing Section (Medium): 20 to 48
-- ...and so on.
-
-<img src="https://github.com/user-attachments/assets/aee3e693-4b1b-4e5d-9959-80ff12811904" align="right" width="500" />
-

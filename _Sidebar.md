@@ -1,7 +1,7 @@
 ### About
 - [**Home**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki)
 - [**FAQ**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/FAQ)
-### Overview
+### Physics
 - [**Mass = Kg?**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mass-=-Kg%3F)
 - [**Game Constants**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Game-Constants)
 ### Component Categories

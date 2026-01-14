@@ -1,0 +1,26 @@
+### Wings
+Mass and the lift parameter (rudder_surface_area) have been increased for all wing sections to compensate for the increased mass of most components, and is now proportional to their size. Lift parameters:
+- Wing Front Section (Small): 4 to 21
+- Wing Section (Small): 8 to 18
+- Wing Section (Medium): 20 to 48
+- ...and so on.
+
+First three of the Wing sections have minor buoyancy surface improvements. Also there are more paintable surfaces for them.
+
+<img src="https://github.com/user-attachments/assets/aee3e693-4b1b-4e5d-9959-80ff12811904" height="300" />
+<img src="https://github.com/user-attachments/assets/e1419577-cd5a-4b71-9330-f94fc2166be6" height="300" />
+<img src="https://github.com/user-attachments/assets/49f587e2-d881-4aad-bde8-d03f8f53b223" height="300" />
+
+### Control surfaces & fins and rudders
+Similar to Wing section, control surfaces have higher mass and lift parameters proportional to their size, and some have more paintable surfaces. Lift parameters:
+- Control Fin Small: no change
+- Control Fin Medium: 8 to 12
+- Control Fin Large: 12 to 18
+- Control Surface (Small): 10 to 21
+- Control Surface (Medium): 28 to 44
+- Control Surface (Large): 70 to 85
+- Fin Rudder: 3.2 to 6
+- Rudder: 13 to 15
+
+
+

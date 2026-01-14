@@ -6,7 +6,7 @@
 - [**Buoyancy and Water Drag**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Buoyancy-and-Water-Drag)
 - [**Air Drag**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Air-Drag)
 - [**Blocks**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Blocks)
-- [**Wings and Control Surfaces**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Wings-and-Control-Surfaces)
+- [**Vehicle Control**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control)
 ### Guides
 - [**Known Issues**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Known-Issues)
 - [**Modifying An Existing Vehicle**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Modifying-An-Existing-Vehicle)

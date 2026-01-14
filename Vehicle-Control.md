@@ -28,4 +28,10 @@ Control fins have higher lift parameters per voxel, but a much lower deflection 
 Wheels except tank wheels now have buoyancy surfaces and they produce drag and provide buoyancy. Their mass are also increased but not as much as I wanted to. Because increasing their mass also makes them harder to accelerate with propulsive power. Also take note that wheels and skis have [hidden mass](https://steamcommunity.com/sharedfiles/filedetails/?id=3151175220).
 
 ### Seats
-The mass of vehicle control seats has been increased to reflect the weight of the crew, since characters weigh only 3 mass units when seated by default. 
+<img src="https://github.com/user-attachments/assets/b4098b5a-146f-496b-8f06-5fb96a2d522f" align="right" width="500" />
+The mass of vehicle control seats has been increased to reflect the weight of the crew, since characters weigh only 3 mass units when seated by default. This change makes them a significant contributor to the total vehicle mass.
+
+Bottom surface of compact pilot seat, driver seat and passenger seat have new paintable surfaces. All seat backs are now passable like the passenger seat allowing free movement to rear. 
+
+
+

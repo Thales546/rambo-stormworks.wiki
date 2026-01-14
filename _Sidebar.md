@@ -5,7 +5,7 @@
 - [**Mass = Kg?**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mass-=-Kg%3F)
 - [**Buoyancy and Water Drag**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Buoyancy-and-Water-Drag)
 - [**Air Drag**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Air-Drag)
-- [**Basic Blocks**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Basic-Blocks)
+- [**Blocks**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Blocks)
 - [**Wings and Control Surfaces**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Wings-and-Control-Surfaces)
 ### Guides
 - [**Known Issues**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Known-Issues)

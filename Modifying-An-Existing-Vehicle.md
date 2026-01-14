@@ -28,13 +28,9 @@ Because vehicle shape now plays a bigger role in drag reduction, vehicles with s
 
 ### Buoyancy surface changes
 
-Walls of enclosed volume made of 1x2, 1x4 wedges will shrink. See [Basic Blocks](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Basic-Blocks) for details.
-
-See [Wings and Control Surfaces](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Wings-and-Control-Surfaces) for details.
-
-See [Wheels TODO](TODO) for details.
-
-- Wheels (Except tank and train wheels)
+- Walls of enclosed volume made of 1x2, 1x4 wedges will shrink. See [Basic Blocks](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Basic-Blocks) for details.
+- Minor changes on some Wing sections, see [Wings and Control Surfaces](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Wings-and-Control-Surfaces) for details.
+- Wheels, except tank and train wheels, now have buoyancy surfaces, see [Wheels TODO](TODO) for details.
 - Tyres
 - Compact Pilot, Driver and Passenger seats' bottom surfaces
 

@@ -7,7 +7,7 @@
 ### Component Categories
 - [**Blocks**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Blocks)
 - [**Vehicle Control: Wings, Wheels, Seats**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control:-Wings,-Wheels,-Seats)
-- [**Mechanics**]()
+- [**Mechanics: Doors, Reaction Wheels**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mechanics:-Doors,-Reaction-Wheels)
 ### Guides
 - [**Known Issues**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Known-Issues)
 - [**Modifying An Existing Vehicle**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Modifying-An-Existing-Vehicle)

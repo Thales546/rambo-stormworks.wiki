@@ -31,7 +31,4 @@ Wheels except tank wheels now have buoyancy surfaces and they produce drag and p
 <img src="https://github.com/user-attachments/assets/b4098b5a-146f-496b-8f06-5fb96a2d522f" align="right" width="500" />
 The mass of vehicle control seats has been increased to reflect the weight of the crew, since characters weigh only 3 mass units when seated by default. This change makes them a significant contributor to the total vehicle mass.
 
-Bottom surface of compact pilot seat, driver seat and passenger seat have new paintable surfaces. All seat backs are now passable like the passenger seat allowing free movement to rear. 
-
-
-
+Bottom of compact pilot seat, driver seat and passenger seat have new paintable surfaces. All seat backs are now passable like the passenger seat allowing free movement to rear. The physical voxel on the flight stick of the compact pilot seat is reduced to allow character to move with more freedom.

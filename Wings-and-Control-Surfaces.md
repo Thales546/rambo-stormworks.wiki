@@ -7,9 +7,9 @@ Mass and the lift parameter (rudder_surface_area) have been increased for all wi
 
 First three of the Wing sections have minor buoyancy surface improvements. Also there are more paintable surfaces for them.
 
-<img src="https://github.com/user-attachments/assets/aee3e693-4b1b-4e5d-9959-80ff12811904" height="300" />
-<img src="https://github.com/user-attachments/assets/e1419577-cd5a-4b71-9330-f94fc2166be6" height="300" />
-<img src="https://github.com/user-attachments/assets/49f587e2-d881-4aad-bde8-d03f8f53b223" height="300" />
+<img src="https://github.com/user-attachments/assets/aee3e693-4b1b-4e5d-9959-80ff12811904" height="250" />
+<img src="https://github.com/user-attachments/assets/e1419577-cd5a-4b71-9330-f94fc2166be6" height="250" />
+<img src="https://github.com/user-attachments/assets/49f587e2-d881-4aad-bde8-d03f8f53b223" height="250" />
 
 ### Control surfaces & fins and rudders
 Similar to Wing section, control surfaces have higher mass and lift parameters proportional to their size, and some have more paintable surfaces. Lift parameters:

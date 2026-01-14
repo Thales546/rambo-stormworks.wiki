@@ -6,7 +6,7 @@
 - [**Game Constants**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Game-Constants)
 ### Component Categories
 - [**Blocks**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Blocks)
-- [**Vehicle Control**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control)
+- [**Vehicle Control: Wings, Wheels, Seats**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control:-Wings,-Wheels,-Seats)
 - [**Mechanics**]()
 ### Guides
 - [**Known Issues**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Known-Issues)

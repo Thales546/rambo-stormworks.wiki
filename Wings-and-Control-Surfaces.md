@@ -22,5 +22,4 @@ Similar to Wing section, control surfaces have higher mass and lift parameters p
 - Fin Rudder: 3.2 to 6
 - Rudder: 13 to 15
 
-
-
+Control fins have higher lift parameters per voxel, but a much lower deflection angle.

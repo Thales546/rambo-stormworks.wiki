@@ -1,5 +1,5 @@
 ### Wings
-Mass and the lift parameter (rudder_surface_area) have been increased for all wing sections to compensate for the increased mass of most components, and is now proportional to their size. Lift parameters:
+Mass and the lift parameter (rudder_surface_area) have been increased for all wing sections to compensate for the increased mass of most components, and is now proportional to their size. Lift parameters for wings are set to 1 per voxel:
 - Wing Front Section (Small): 4 to 21
 - Wing Section (Small): 8 to 18
 - Wing Section (Medium): 20 to 48

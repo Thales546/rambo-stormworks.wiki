@@ -12,5 +12,9 @@ Because air and water drag are reduced, efficiency of propellers are lowered as 
 Their mass are increased as well and air propellers' sound range is increased by 10 times.
 
 ### Liquid Fuel Rockets
-Small LF Rocket was 40 mass and produces 6300 mass of thrust (apparently 100 mass of thrust per voxel) by default. The TWR of LF rockets was too high, so their mass has been increased.
+Small LF Rocket was 40 mass and produces 6300 mass of thrust (apparently 100 mass of thrust per voxel) by default. The TWR of LF rockets was too high, so their mass has been increased. Thrust to Weight ratios:
+- Liquid Fuel Rocket (Small): 6300 / 300 = 21
+- Liquid Fuel Rocket (Medium): 22500 / 1000 = 22.5
+- Liquid Fuel Rocket (Large): 58500 / 2500 = 23.4
+
 

@@ -1,4 +1,6 @@
-Some components in this category have had their mass adjusted to more realistic values. Check [Vehicle Control](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control:-Wings,-Wheels,-Seats#seats-and-other-components) page for seats and beds. Some of the mass changes are to give an example:
+Some components in this category have had their mass adjusted to more realistic values. Check [Vehicle Control](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control:-Wings,-Wheels,-Seats#seats-and-other-components) page for seats and beds.
+
+Some of the mass changes are to give an example:
 - Outfit Inventory (Diving): 9 to 54
 - Outfit Inventory (Space Exploration): 9 to 90
 - Outfit Inventory (Bomb Disposal): 9 to 33

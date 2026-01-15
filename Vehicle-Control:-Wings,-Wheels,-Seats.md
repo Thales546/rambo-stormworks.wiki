@@ -31,9 +31,14 @@ Wheels except tank wheels now have buoyancy surfaces and they produce drag and p
 
 <img src="https://github.com/user-attachments/assets/b4098b5a-146f-496b-8f06-5fb96a2d522f" align="right" width="500" />
 
-The mass of vehicle control seats has been increased to reflect the weight of the crew, since characters weigh only 3 mass when seated by default. This change makes them a significant contributor to the total vehicle mass.
+The mass of vehicle control seats has been increased to reflect the weight of the crew, since characters weigh only 3 mass when seated by default.
 
-Passenger seats and beds receive a smaller mass increase, as they are considered to be occupied at 2/3 and 1/2 capacity respectively, while control seats are assumed to be always occupied.
+Passenger seats and beds receive a smaller mass increase, as they are considered to be occupied at 2/3 and 1/2 capacity respectively, while control seats are assumed to be always occupied. Some of the mass changes of seats to give an example:
+- **Compact Pilot Seat**: 7 to 100 (10 for seat itself, 70 for the crew, 20 for the crew equipment, full occupation ratio)
+- **Passenger Seat**: 6 to 66 (6 for the seat itself, 47 for the passenger, 13 for the luggage, with 2/3 occupation ratio)
+- **Bed**: 20 to 75 (30 for the bed itself, 35 for the passenger, 10 for the luggage, with 1/2 occupation ratio)
+
+This change makes them a significant contributor to the total vehicle mass.
 
 Bottom of compact pilot seat, driver seat and passenger seat have new paintable surfaces. All seat backs are now passable like the passenger seat allowing free movement to rear. The physical shape of the voxel on flight stick of compact pilot seat is reduced to allow character to move with more freedom.
 

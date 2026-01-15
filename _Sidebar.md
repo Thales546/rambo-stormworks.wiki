@@ -11,7 +11,7 @@
 - [**Mechanics: Doors, Reaction Wheels**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mechanics:-Doors,-Reaction-Wheels)
 - [**Propulsion: Prefab Engines, Propellers, Rockets, Motors, LF Rockets, SRBs**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Propulsion:-Prefab-Engines,-Propellers,-Rockets,-Motors,-LF-Rockets,-SRBs)
 - [**Specialist Equipments, Sensors and Decorative**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Specialist-Equipments,-Sensors-and-Decorative)
-- [**asdd**](asd)
+- [**Fluids**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Fluids)
 ### Guides
 - [**Known Issues**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Known-Issues)
 - [**Modifying An Existing Vehicle**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Modifying-An-Existing-Vehicle)

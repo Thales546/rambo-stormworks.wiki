@@ -31,7 +31,7 @@ Wheels except tank wheels now have buoyancy surfaces and they produce drag and p
 
 <img src="https://github.com/user-attachments/assets/b4098b5a-146f-496b-8f06-5fb96a2d522f" align="right" width="500" />
 
-The mass of vehicle control seats has been increased to reflect the weight of the crew, since characters weigh only 3 mass units when seated by default. This change makes them a significant contributor to the total vehicle mass.
+The mass of vehicle control seats has been increased to reflect the weight of the crew, since characters weigh only 3 mass when seated by default. This change makes them a significant contributor to the total vehicle mass.
 
 Passenger seats and beds receive a smaller mass increase, as they are considered to be occupied at 2/3 and 1/2 capacity respectively, while control seats are assumed to be always occupied.
 

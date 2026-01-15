@@ -23,3 +23,4 @@ Some components have had their mass increased in this category.
 - Sonar (Large): 200 to 1800
 
 ### Decorative
+Mass of large and small tyre is increased and added buoyancy surfaces on them.

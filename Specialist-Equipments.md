@@ -1,0 +1,1 @@
+Some components in this category have had their mass adjusted to more realistic values. Check [Vehicle Control](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control:-Wings,-Wheels,-Seats#seats-and-other-components) page for seats and beds.

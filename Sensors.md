@@ -1,4 +1,4 @@
-Some components have their mass increased for realism.
+Some components have had their mass increased in this category.
 - Radar (Basic): 10 to 40
 - Radar (AWACS): 1100 to 5000
 - Radar (Dish): 550 to 1000

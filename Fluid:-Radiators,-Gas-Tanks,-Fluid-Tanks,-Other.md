@@ -12,6 +12,11 @@ Gas mass in custom tanks have no mass. I am expecting this to be fixed sooner or
 
 ### Fluid Tanks
 Fluid mass in **prefab fluid tanks** is only 0.1 mass per liter while fluid mass in **custom fluid tanks** is 1 mass per liter with this mod. To keep them consistent, the mass of prefab fluid tanks has been increased to bring them in line with custom fluid tanks. Mass of fluid tanks are:
-- Fluid Tank Small: 
-- Fluid Tank Medium: 
-- Fluid Tank Large: 
+- Fluid Tank Small: 1 to 30
+- Fluid Tank Medium: 6 to 176
+- Fluid Tank Large: 22 to 650
+
+### Other
+Some other components in fluid category have their mass changed in favor of realism and gameplay balance.
+- Air Scoop Intake 1x1: 1 to 4
+- Fluid Jet: 10 to 1000

@@ -17,4 +17,4 @@ Small LF Rocket was 40 mass and produces 6300 mass of thrust (apparently 100 mas
 - Liquid Fuel Rocket (Medium): 22500 / 1000 = 22.5
 - Liquid Fuel Rocket (Large): 58500 / 2500 = 23.4
 
-
+### 

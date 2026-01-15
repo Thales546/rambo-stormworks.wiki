@@ -17,4 +17,14 @@ Small LF Rocket was 40 mass and produces 6300 mass of thrust (apparently 100 mas
 - Liquid Fuel Rocket (Medium): 22500 / 1000 = 22.5
 - Liquid Fuel Rocket (Large): 58500 / 2500 = 23.4
 
-### 
+Since gas mass in custom tanks are zero (must be bug), liquid fuel rocket vehicles won't be as heavy as they should be.
+
+### Solid Rocket Boosters
+Mass of SRBs and their fuel components including the fin variants are increased. TWR of SRBs are greater than the TWR of LF Rockets. Thrust (mass) to Weight (mass) ratios:
+- Solid Rocket Booster (Small): 2500 / 12 = 208
+- Solid Rocket Booster (Medium): 22500 / 400 = 56
+- Solid Rocket Booster (Large): 60000 / 1000 = 60
+- Solid Rocket Booster (Huge): 120000 / 1800 = 67
+
+Take note that Solid Rocket fuel have also hidden 1 mass per 15000 fuel.
+

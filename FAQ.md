@@ -11,7 +11,7 @@ Since the mod only modifies stock components and does not add new ones, the same
 There are changes on paintable & buoyancy surfaces and few voxel physics shapes and they will be listed on a later pages. For example, if 1x2 wedge’s diagonal face is used as part of fluid tank interior, the tank’s capacity will shrink by using this mod. Because basic blocks (except 1x1s) are now filled to improve buoyancy and reduce drag.
 
 ### Why does it change component mass and propulsion instead of being only a game_constants (buoyancy, air/water drag..etc) mod?
-Stock vehicles are usually overpowered unless they deliberately built with modest powerplants and weight blocks, which runs counter to challenging design. Overpowered vehicles can reach extreme speeds if there was not extreme drag as well. Therefore, in my opinion, a physics mod for Stormworks needs component mass and propulsion rebalancing to make a meaningful shift toward realism.
+Stock vehicles are usually overpowered unless they deliberately built with modest powerplants and weight blocks, which runs counter to challenging design. **Overpowered vehicles can reach extreme speeds if there was not extreme drag as well**. Therefore, in my opinion, a physics mod for Stormworks needs component mass and propulsion rebalancing to make a meaningful shift toward realism.
 
 ### Is my old mod (Aviation Parts and Block Overhaul) compatible with this one, and why hasn’t it been updated?
 Even though it is technically compatible, it does not share the same philosophy, as it was not possible to modify the game’s physics at the time it was made. In the future, I may take pieces from it, update and re-upload them separately as windows, square pyramids, wings & control surfaces, and so on.

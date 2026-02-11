@@ -4,7 +4,7 @@ Basic blocks (other than 1x1s) with new buoyancy surfaces have better buoyancy a
 ![basicblocks](https://github.com/user-attachments/assets/2eea5048-772b-480a-b427-709573f0fc11)
 
 ### Mass
-Basic blocks are the fundamental building elements for vehicles of all types and sizes. In the base game, they tend to be too light for large vehicles and too heavy for small ones. While 1 mass per cube can be a reasonable average, this mod shifts the primary contributors of vehicle mass toward powerplants, fuel, payload, and other equipment.
+Basic blocks are the fundamental building elements for vehicles of all types and sizes. In the base game, they tend to be too light for large vehicles and too heavy for small ones. While 1 mass per cube can be a reasonable average, **this mod shifts the primary contributors of vehicle mass toward powerplants, fuel, payload**, and other equipment.
 
 As a result, the mass of basic blocks has been reduced and standardized to 0.25 mass per voxel. For example:
 - Cube, 1×1 Wedge, and 1×1 Pyramid blocks all have a mass of 0.25.

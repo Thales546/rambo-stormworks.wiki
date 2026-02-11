@@ -4,7 +4,7 @@
 - [**FAQ**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/FAQ)
 ### Physics
 - [**Mass = Kg?**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mass-=-Kg%3F)
-- [**Aerodynamics and Hydrodynamics**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Game-Constants)
+- [**Buoyancy, Water and Air Drag**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Game-Constants)
 ### Component Categories
 - [**Blocks**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Blocks)
 - [**Vehicle Control: Wings, Wheels, Seats**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control:-Wings,-Wheels,-Seats)

@@ -4,7 +4,7 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 
 - Get [Stormworks Physics Overhaul](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) mod (not ready)
 - Join [Discord](https://discord.gg/DSMWtpKgYH)
-- You can use [Issues](https://github.com/Thales546/StormworksPhysicsOverhaul/issues) page for reporting issues and suggestions.
+- You can create [Issues](https://github.com/Thales546/StormworksPhysicsOverhaul/issues) for feedback and suggestions.
 
 ### Physics Overhaul mod for Stormworks aims to improve buoyancy and inertia in Stormworks by;
 - reducing air and water drag,

@@ -7,8 +7,8 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 - You can create [Issues](https://github.com/Thales546/StormworksPhysicsOverhaul/issues) for feedback and suggestions.
 
 ### Physics Overhaul mod for Stormworks aims to improve buoyancy and inertia in Stormworks by;
-- reducing air and water drag,
-- increasing the mass of most components while decreasing some others to more reasonable/realistic levels,
+- adjusting air and water drag,
+- increasing the mass of some components (like engines) while decreasing some others to more reasonable/realistic levels,
 - nerfing propulsion,
 - increasing buoyancy and fluid mass,
 - adding & improving buoyancy surfaces on basic blocks and some other components.

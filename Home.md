@@ -19,5 +19,5 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 - Expect new challenges: no more featherweight payloads, fuel and powerplants.
 - There are also cosmetic changes such as additional paintable surfaces, few sound and mesh improvements.
 
-**Below image is comparing a seaplane on water which has 5-10x times higher buoyancy:**
+**Below image is comparison between stock and modded; 5-10x times higher buoyancy:**
 ![GooseCompare](https://github.com/user-attachments/assets/013e22c4-ddc2-4ae1-be21-d7b889ee25da)

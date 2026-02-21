@@ -16,4 +16,4 @@
 - [**Known Issues**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Known-Issues)
 - [**Modifying An Existing Vehicle**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Modifying-An-Existing-Vehicle)
 - [**TODO: General Vehicle Building Tips**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/General-Vehicle-Building-Tips)
-- [**TODO: Preset Vehicles**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Preset-Vehicles)
+- [**Preset Vehicles**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Preset-Vehicles)

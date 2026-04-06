@@ -14,7 +14,7 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 - Higher airspeed is achievable with less propulsion.
 - Aerodynamic shape is far more important for drag reduction.
 - Basic building blocks and few dozen other components have better buoyancy (aerodynamic) surfaces which reflect their shape.
-- Component mass rebalance; heavier engine components, lighter basic blocks..etc.
+- Component mass rebalance; heavier engine components, weapons, seats, fuel; lighter basic blocks..etc.
 - No new components but stock components are modified with compatibility in mind. You can load and run your stock vehicles without voxel or logic mismatch.
 - Cosmetic changes: Fixed a lot of texture z-fighting by shrinking meshes very slightly, many components are now paintable such as weapons, few sound changes and static NPCs on passenger seats/beds.
 

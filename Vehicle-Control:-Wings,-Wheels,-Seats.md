@@ -1,5 +1,5 @@
 ### Wings
-Mass and the lift parameter (rudder_surface_area) have been increased for all wing sections to compensate for the increased mass of most components, and is now proportional to their size. Lift parameters for wings are set to 0.5 per voxel:
+Mass and the lift parameter (rudder_surface_area) have been updated for all wing sections to make them proportional to their size. Lift parameters for wings are set to 0.5 per voxel:
 - Wing Front Section (Small): 4 to 10.5
 - Wing Section (Small): 8 to 9
 - Wing Section (Medium): 20 to 24
@@ -25,7 +25,7 @@ Similar to Wing section, control surfaces have higher mass and lift parameters p
 Control fins have higher lift parameters per voxel, but a much lower deflection angle.
 
 ### Wheels and skis
-Wheels except tank wheels now have buoyancy surfaces and they produce drag and provide buoyancy. Their mass are also increased but not as much as I wanted to. Because increasing their mass also makes them harder to accelerate with propulsive power. Also take note that wheels and skis have [hidden mass](https://steamcommunity.com/sharedfiles/filedetails/?id=3151175220).
+Wheels except tank wheels now have buoyancy surfaces and they produce drag and provide buoyancy. Their mass are also increased but not as much as I wanted to. Because increasing their mass also makes them harder to accelerate with propulsive power. Also take note that wheels and skis have [hidden mass](https://steamcommunity.com/sharedfiles/filedetails/?id=3151175220). Mass of tank wheels (not the tank drive wheels) are increased to realistic levels since they do not affect the propulsive power.
 
 ### Seats and other components
 

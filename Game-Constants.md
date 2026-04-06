@@ -19,7 +19,7 @@ Although 0.5 mass/L represents only half of real-world water density, most vehic
 ### Water drag
 Water drag is currently same as before. However increased buoyancy allows water vehicles to have a shorter draft, which further reduces drag. Additionally, filling the interiors of basic blocks (except 1×1s which are already filled) with buoyancy surfaces significantly lowers drag. After reducing drag with various ways, water propellers are nerfed by %35 in combination with significantly increased mass of vehicles.
 
-### Air drag pressure/suction
+### Air drag with pressure/suction
 
 Air drag that is affecting buoyancy surfaces is increased. This means vehicle shape is far more important for keeping air drag low. Sealed interiors benefit from this change.
 
@@ -28,7 +28,8 @@ This is the result of weeks of test flights with various aerodynamic constants. 
 As you can see in the below image, with stock settings, speed is mostly same with all ten configurations. With the modded settings, aerodynamic nose cone makes big difference as well as landing gear position. The pointier nose however is slightly slower than the pointy nose. Even though it is made of 1x4 blocks, the actual buoyancy surfaces of 1x4 blocks are still made of 1x1 surfaces. Also considering bigger overall size, its slower speed can be understantable.
 ![alt](https://github.com/user-attachments/assets/cafe4974-2aa6-41ef-b34a-409f27483808)
 
-### Air high speed threshold
+### Air drag with high speed threshold
 In stock settings, there is also another aerodynamic drag constant which activates at 50m/s and adds additive drag. This threshold in this mod has been increased to 150 m/s and its effect has been reduced by 50%. Its role is now to prevent jet aircraft from reaching too high speeds. Since propeller efficiency can be reduced but jet engine thrust cannot be nerfed (as far as I know), this approach is used instead. If you know a way to nerf it let me know.
 
-
+### Gliding
+In real world glide ratio of Cessna 172 is 9:1. This means that it can fly 9 meters while losing 1 meter of altitude without engine power. In Stormworks glide ratio of a 3:1 is good ratio if the aircraft is made with sealed interior and has sufficient wing components and without too many xml-edited blocks or sub-bodies. This mod is not able to improve gliding in any significant margin. But still there is a slight improvement over stock glide performance.

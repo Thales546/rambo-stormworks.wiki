@@ -1,5 +1,5 @@
 ### Is Physics Overhaul mod right for you?
-With this mod, some aspects of vehicle design become more challenging, while others become easier. Aircraft will carry less fuel and payload and will require more powerful engines. There is now a strong incentive to build airplanes, which are far more capable than helicopters thanks to the lift provided by their wings.
+With this mod, some aspects of vehicle design become more challenging, while others become easier. Aircrafts will be able to carry less fuel and payload and will require more powerful engines. There is now a strong incentive to build airplanes, which are far more capable than helicopters thanks to the lift provided by their wings.
 
 Ships will have a shorter draft, making it easier to achieve natural stability by using ballast or weight blocks. Streamlined basic blocks generate less drag and sealed interiors are more important for reducing drag. Offset thrust is also less problematic.
 

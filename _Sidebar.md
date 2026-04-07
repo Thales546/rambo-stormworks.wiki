@@ -10,7 +10,7 @@
 - [**Vehicle Control: Wings, Wheels, Seats**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control:-Wings,-Wheels,-Seats)
 - [**Mechanics: Doors, Reaction Wheels**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mechanics:-Doors,-Reaction-Wheels)
 - [**Propulsion: Prefab Engines, Propellers, Rockets, Motors, LF Rockets, SRBs**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Propulsion:-Prefab-Engines,-Propellers,-Rockets,-Motors,-LF-Rockets,-SRBs)
-- [**Specialist Equipments, Sensors and Decorative**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Specialist-Equipments,-Sensors-and-Decorative)
+- [**Specialist Equipments, Logic, Displays, Sensors and Decorative**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Specialist-Equipments,-Logic,-Displays,-Sensors-and-Decorative)
 - [**Fluid: Radiators, Gas Tanks, Fluid Tanks, Other**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Fluid:-Radiators,-Gas-Tanks,-Fluid-Tanks,-Other)
 ### Guides
 - [**Known Issues**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Known-Issues)

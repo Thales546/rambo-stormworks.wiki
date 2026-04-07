@@ -43,7 +43,13 @@ Wheels now have buoyancy surfaces and they produce drag and provide buoyancy. Th
 - **Medium Wheel**: 10 to 60 (hidden mass: 60)
 - **Small Wheel**: 5 to 16 (hidden mass: 16)
 
-Mass of tank wheels (not the tank drive wheels) are increased to realistic levels since they do not affect the propulsive power.
+Mass of tank wheels are increased to realistic levels since they do not affect the propulsive power. But mass of Tank Drive Wheels are not changed because increasing their mass affect the acceleration.
+
+- **Tank Wheel (Small)**: 20 to 100 (hidden mass: 8)
+- **Tank Wheel (Small/Wide)**: 25 to 200 (hidden mass: 8)
+- **Tank Wheel (Medium)**: 30 to 360 (hidden mass: 12.5)
+- **Tank Wheel (Large)**: 40 to 640 (hidden mass: 12.5)
+- **Tank Wheel (Huge)**: 80 to 2500 (hidden mass: 20)
 
 Base part of wheels and tank wheels are now paintable.
 
@@ -57,6 +63,13 @@ Passenger seats and beds receive a smaller mass increase, as they are considered
 - **Compact Pilot Seat**: 7 to 100 (10 for seat itself, 70 for the crew, 20 for the crew equipment, full occupation ratio)
 - **Passenger Seat**: 6 to 66 (6 for the seat itself, 47 for the passenger, 13 for the luggage, with 2/3 occupation ratio)
 - **Bed**: 20 to 75 (30 for the bed itself, 35 for the passenger, 10 for the luggage, with 1/2 occupation ratio)
+- **Pilot Seat**: 20 to 105
+- **Control Handle**: 1 to 72
+- **Helm**: 15 to 96
+- **Pilot Seat (HOTAS)**: 50 to 145
+- **Driver Seat**: 10 to 110
+- **Saddle Seat**: 5 to 84
+- **Space Seat**: 3 to 155
 
 This change makes them a significant contributor to the total vehicle mass.
 
@@ -66,3 +79,11 @@ Decorative static NPCs can be selected by hat selection on passenger seats and b
 ![alt](https://github.com/user-attachments/assets/993c12cd-7cc2-477f-81bc-d88977afe588)
 
 Additionally in this category, radios and gyro become lighter. Friction pad becomes paintable.
+- **Gyro**: 10 to 4
+- **RX Directional**: 20 to 15
+- **RX Directional (Large)**: 35 to 75
+- **Radio RX Huge**: 20 to 3 (hidden mass: 1)
+- **Radio RX Large**: 12 to 2 (hidden mass: 1)
+- **Radio RX Medium**: 8 to 1 (hidden mass: 1)
+- **Radio RX Small**: 5 to 1
+- **Radio Video Recv and Xmit**: 10 to 3

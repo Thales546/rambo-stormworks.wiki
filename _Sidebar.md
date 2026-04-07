@@ -11,8 +11,8 @@
 - **2: [Mechanics: Doors, Reaction Wheels](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mechanics:-Doors,-Reaction-Wheels)**
 - **3: [Propulsion: Prefab Engines, Propellers, Rockets, Motors, LF Rockets, SRBs](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Propulsion:-Prefab-Engines,-Propellers,-Rockets,-Motors,-LF-Rockets,-SRBs)**
 - **4 to 8: [Specialist Equipment, Logic, Displays, Sensors and Decorative](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Specialist-Equipment,-Logic,-Displays,-Sensors-and-Decorative)**
-- **9: [Fluid: Radiators, Gas Tanks, Fluid Tanks, Other](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Fluid:-Radiators,-Gas-Tanks,-Fluid-Tanks,-Other)**
-- **10: [Electric](url)**
+- **9 to 10: [Fluid and Electric: Radiators, Gas Tanks, Fluid Tanks, Batteries, Generators](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Fluid-and-Electric:-Radiators,-Gas-Tanks,-Fluid-Tanks,-Batteries,-Generators)**
+- **11: [text](url)**
 ### Guides
 1. [**Known Issues**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Known-Issues)
 2. [**Modifying An Existing Vehicle**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Modifying-An-Existing-Vehicle)

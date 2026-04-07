@@ -37,5 +37,9 @@ Some components have had their mass increased in Sensors category.
 
 Buoyancy surfaces added to Radars that creates drag and buoyancy.
 
+Editor only blue indicators are added to these components:
+
+<img src="https://github.com/user-attachments/assets/d44ba6b2-02a0-4169-bcd6-dde0dd2d3319" height="300">
+
 ### Decorative
 The mass of both large and small tyres has been increased, and buoyancy surfaces have been added to them.

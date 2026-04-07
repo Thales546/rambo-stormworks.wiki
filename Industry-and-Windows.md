@@ -1,4 +1,4 @@
-## Industry
+### Industry
 Most components in this category have their mass increased except Oil Rig (TODO) and some other components (which seems alright).
 
 - **Electric Furnace**: 220 to 2200
@@ -16,3 +16,5 @@ Most components in this category have their mass increased except Oil Rig (TODO)
 - **Steam Piston (Large)**: 300 to 3750
 - **Steam Turbine**: 500 to 6000
 
+## Windows
+Mass of windows seems right, no change needed. There is only a minor change to **Window Corner Full 3x3** to improve the visibility of the cockpit instruments by removing certain attachment surfaces.

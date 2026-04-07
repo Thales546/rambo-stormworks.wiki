@@ -37,7 +37,7 @@ Mass of SRBs and their fuel components including the fin variants are increased.
 Take note that Solid Rocket fuel have also hidden 1 mass per 15000 fuel.
 
 ### Electric Motors
-Their mass are doubled and sound volume increased.
+Their mass are quadrupled and sound gain increased.
 
 ### Train Wheels
 There are no changes to train wheels yet. They have a hidden 1000 mass.

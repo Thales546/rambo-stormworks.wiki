@@ -22,7 +22,7 @@ Fluid mass in **prefab fluid tanks** is only 0.1 mass per liter while fluid mass
 - Fluid Tank Medium: 6 to 176
 - Fluid Tank Large: 22 to 650
 
-### Other
+### Other liquid components
 Some other components in fluid category have their mass changed in favor of realism and gameplay balance.
 - Catalytic Converter: 1 to 5
 - Cryo Cooler: 4 to 40
@@ -35,3 +35,6 @@ Some other components in fluid category have their mass changed in favor of real
 ### Some componens are made paintable and some got editor-only blue arrows:
 ![paintableFluids](https://github.com/user-attachments/assets/d72ee858-926c-4b18-ab66-09da38975c55)
 ![BlueArrows](https://github.com/user-attachments/assets/b8edc368-d970-4e14-8fed-de7247b83896)
+
+### Electric
+Mass of Batteries and Generators are doubled. Mass of Solar Cells are halved. Buoyancy surfaces are added to Batteries to create drag and buoyancy.

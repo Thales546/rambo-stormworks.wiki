@@ -3,7 +3,9 @@ Mass and the lift parameter (rudder_surface_area) have been updated for all wing
 - Wing Front Section (Small): 4 to 10.5
 - Wing Section (Small): 8 to 9
 - Wing Section (Medium): 20 to 24
-- ...and so on.
+- Wing Section (Large): 40 to 100
+- Wing Section (XLarge): 70 to 136
+- Wing Section (XXLarge): 120 to 171
 
 First three of the Wing sections have minor buoyancy surface improvements. Also there are more paintable surfaces for them.
 
@@ -12,7 +14,7 @@ First three of the Wing sections have minor buoyancy surface improvements. Also 
 <img src="https://github.com/user-attachments/assets/49f587e2-d881-4aad-bde8-d03f8f53b223" height="240" />
 
 ### Control surfaces & fins and rudders
-Similar to Wing section, control surfaces have higher mass and lift parameters proportional to their size, and some have more paintable surfaces. Lift parameters:
+Similar to Wing section, control surfaces have higher mass and lift parameters proportional to their size, and have more paintable surfaces. Lift parameters:
 - Control Fin Small: 2 (no change)
 - Control Fin Medium: 8 (no change)
 - Control Fin Large: 12 (no change)
@@ -25,7 +27,9 @@ Similar to Wing section, control surfaces have higher mass and lift parameters p
 Control fins have higher lift parameters per voxel, but a much lower deflection angle.
 
 ### Wheels, tank wheels and skis
-Wheels except tank wheels now have buoyancy surfaces and they produce drag and provide buoyancy. Their mass are also increased but not as much as I wanted to. Because increasing their mass also makes them harder to accelerate with propulsive power. Also take note that wheels and skis have [hidden mass](https://steamcommunity.com/sharedfiles/filedetails/?id=3151175220). Mass of tank wheels (not the tank drive wheels) are increased to realistic levels since they do not affect the propulsive power.
+Wheels now have buoyancy surfaces and they produce drag and provide buoyancy. Their mass are also increased but not as much as I wanted to. Because increasing their mass also makes them harder to accelerate with propulsive power. Also take note that wheels and skis have [hidden mass](https://steamcommunity.com/sharedfiles/filedetails/?id=3151175220). Mass of tank wheels (not the tank drive wheels) are increased to realistic levels since they do not affect the propulsive power. Mass of train wheels are not changed yet.
+
+Base part of wheels and tank wheels are paintable.
 
 ### Seats and other components
 
@@ -45,6 +49,4 @@ Bottom of compact pilot seat, driver seat and passenger seat have new paintable 
 Decorative static NPCs can be selected by hat selection on passenger seats and beds.
 ![alt](https://github.com/user-attachments/assets/993c12cd-7cc2-477f-81bc-d88977afe588)
 
-
-
-Additionally in this category, radios and gyro become lighter.
+Additionally in this category, radios and gyro become lighter. Friction pad becomes paintable.

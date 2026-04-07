@@ -1,11 +1,11 @@
 ### Wings
 Mass and the lift parameter (rudder_surface_area) have been updated for all wing sections to make them proportional to their size. Lift parameters for wings are set to 0.5 per voxel:
-- Wing Front Section (Small): 4 to 10.5
-- Wing Section (Small): 8 to 9
-- Wing Section (Medium): 20 to 24
-- Wing Section (Large): 40 to 100
-- Wing Section (XLarge): 70 to 136
-- Wing Section (XXLarge): 120 to 171
+- **Wing Front Section (Small)**: 4 to 10.5
+- **Wing Section (Small)**: 8 to 9
+- **Wing Section (Medium)**: 20 to 24
+- **Wing Section (Large)**: 40 to 100
+- **Wing Section (XLarge)**: 70 to 136
+- **Wing Section (XXLarge)**: 120 to 171
 
 First three of the Wing sections have minor buoyancy surface improvements. Also there are more paintable surfaces for them.
 
@@ -15,14 +15,14 @@ First three of the Wing sections have minor buoyancy surface improvements. Also 
 
 ### Control surfaces & fins and rudders
 Similar to Wing section, control surfaces have higher mass and lift parameters proportional to their size, and have more paintable surfaces. Lift parameters:
-- Control Fin Small: 2 (no change)
-- Control Fin Medium: 8 (no change)
-- Control Fin Large: 12 (no change)
-- Control Surface (Small): 10 to 16
-- Control Surface (Medium): 28 to 33
-- Control Surface (Large): 70 to 64
-- Fin Rudder: 3.2 to 5
-- Rudder: 13 (no change)
+- **Control Fin Small**: 2 (no change)
+- **Control Fin Medium**: 8 (no change)
+- **Control Fin Large**: 12 (no change)
+- **Control Surface (Small)**: 10 to 16
+- **Control Surface (Medium)**: 28 to 33
+- **Control Surface (Large)**: 70 to 64
+- **Fin Rudder**: 3.2 to 5
+- **Rudder**: 13 (no change)
 
 Control fins have higher lift parameters per voxel, but a much lower deflection angle.
 

@@ -1,7 +1,7 @@
 Almost every component in this category have their mass increased to realistic values.
 
 ### Guns
-- Machine Gun: no change
+- Machine Gun: 10 (no change)
 - Light Autocannon: 25 to 100
 - Heavy Autocannon: 50 to 400
 - Battle Cannon: 100 to 2000
@@ -23,4 +23,10 @@ Almost every component in this category have their mass increased to realistic v
 - Artillery Cannon Muzzle Brake: 80 to 1160
 
 ### Belts
-- 
+Autocannon belts do not hold ammo while the bigger cannon belts hold ammo. That is why autocannon belts are significantly lighter than the bigger cannon belts. I'm not going to write down the mass of every belt component here, but here are some examples:
+- Autocannon Belt (Straight): 3 (no change)
+- Battle Cannon Belt (Straight): 3 to 54
+- Artillery Cannon Belt (Straight): 4 to 270
+- Bertha Cannon Belt (Straight): 63 to 1080
+
+### Gun Drums

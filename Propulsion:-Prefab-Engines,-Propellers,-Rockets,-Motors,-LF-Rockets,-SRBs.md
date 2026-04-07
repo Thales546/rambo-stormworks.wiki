@@ -16,12 +16,16 @@ Because air and water drag are reduced, efficiency of propellers are lowered. Ol
 Their mass are increased as well and air propellers' sound range is increased by 10 times.
 
 ### Liquid Fuel Rockets
-Small LF Rocket was 40 mass and produces 6300 mass of thrust (apparently 100 mass of thrust per voxel) by default. The TWR of LF rockets was too high, so their mass has been increased. Thrust (mass) to Weight (mass) ratios:
-- Liquid Fuel Rocket (Small): 6300 / 300 = 21
-- Liquid Fuel Rocket (Medium): 22500 / 1000 = 22.5
-- Liquid Fuel Rocket (Large): 58500 / 2500 = 23.4
+The Small LF Rocket originally had a mass of 40 and produced 6300 units of thrust (approximately 100 thrust per voxel). This resulted in an excessively high thrust-to-weight ratio (TWR). To address this, the mass of LF rockets should be increased to approximately 300, 1000, and 2500 for the small, medium, and large variants, respectively.
 
-Since gas mass in custom tanks are zero (must be bug), liquid fuel rocket vehicles won't be as heavy as they should be.
+However, there is an additional issue with LF rocket fuel mass. These rockets use oxygen and hydrogen gas, but in custom tanks, these gases have no mass. In reality, rocket fuel typically accounts for more than half of a rocket’s total mass.
+
+As a workaround for the missing fuel mass, the mass of the rocket engines has been further increased to better approximate realistic performance.
+
+Thrust (mass) to Weight (mass) ratios:
+- Liquid Fuel Rocket (Small): 6300 / 2100 = 3
+- Liquid Fuel Rocket (Medium): 22500 / 7500 = 3
+- Liquid Fuel Rocket (Large): 58500 / 19500 = 3
 
 ### Solid Rocket Boosters
 Mass of SRBs and their fuel components including the fin variants are increased. TWR of SRBs are greater than the TWR of LF Rockets. Thrust (mass) to Weight (mass) ratios:

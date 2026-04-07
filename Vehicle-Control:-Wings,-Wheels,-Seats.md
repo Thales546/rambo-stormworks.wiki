@@ -42,4 +42,9 @@ This change makes them a significant contributor to the total vehicle mass.
 
 Bottom of compact pilot seat, driver seat and passenger seat have new paintable surfaces. All seat backs are now passable like the passenger seat allowing free movement to rear. The physical shape of the voxel on flight stick of compact pilot seat is reduced to allow character to move with more freedom.
 
+Decorative static NPCs can be selected by hat selection on passenger seats and beds.
+![alt](https://github.com/user-attachments/assets/993c12cd-7cc2-477f-81bc-d88977afe588)
+
+
+
 Additionally in this category, radios and gyro become lighter.

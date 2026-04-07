@@ -11,7 +11,7 @@
 - **2: [Mechanics: Doors, Reaction Wheels](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mechanics:-Doors,-Reaction-Wheels)**
 - **3: [Propulsion: Prefab Engines, Propellers, Rockets, Motors, LF Rockets, SRBs](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Propulsion:-Prefab-Engines,-Propellers,-Rockets,-Motors,-LF-Rockets,-SRBs)**
 - **4 to 8: [Specialist Equipment, Logic, Displays, Sensors and Decorative](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Specialist-Equipment,-Logic,-Displays,-Sensors-and-Decorative)**
-- **9 to 10: [Fluid and Electric: Radiators, Gas Tanks, Fluid Tanks, Batteries, Generators](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Fluid-and-Electric:-Radiators,-Gas-Tanks,-Fluid-Tanks,-Batteries,-Generators)**
+- **9 to 10: [Fluid and Electric: Radiators, Gas Tanks, Fluid Tanks](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Fluid-and-Electric:-Radiators,-Gas-Tanks,-Fluid-Tanks)**
 - **11: [text](url)**
 ### Guides
 1. [**Known Issues**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Known-Issues)

@@ -1,14 +1,20 @@
 ### Radiators
 The mass of radiators has been increased to more realistic levels, while heat exchangers remain at their default values. This is because, in comparison testing, radiators are more efficient: the 5×3 Air–Liquid Heat Exchanger performs only slightly better than the Fluid Heat Radiator despite being five times larger.
 
+Mass changes:
+- Fluid Heat Radiator: 10 to 33
+- Fluid Heat Sink: 18 to 55
+- Fluid Heat Radiator 3x3 (Electric): 10 to 41
+- Fluid Heat Radiator 5x5 (Electric): 25 to 113
+
 ### Gas Tanks
 Pressurized gas tanks need to be heavy to withstand internal pressure. Thus, the mass of prefab gas tanks has been increased to more realistic levels. The mass of the gas they contain is the same as prefab fluid tanks at 0.1 mass per liter, which is close to the real-world mass of gas at around 60 atm. Mass of gas tanks are:
-- Gas Tank (Small): 2 to 30
-- Gas Tank (Medium): 5 to 65
-- Gas Tank (Large): 12 to 500
-- Gas Tank (Huge): 22 to 1700
+- Gas Tank (Small): 2 to 12
+- Gas Tank (Medium): 5 to 23
+- Gas Tank (Large): 12 to 165
+- Gas Tank (Huge): 22 to 480
 
-Gas mass in custom tanks have no mass. I am expecting this to be fixed sooner or later.
+Gas mass in custom tanks have no mass and currently not possible to mod.
 
 ### Fluid Tanks
 Fluid mass in **prefab fluid tanks** is only 0.1 mass per liter while fluid mass in **custom fluid tanks** is 1 mass per liter with this mod. To keep them consistent, the mass of prefab fluid tanks has been increased to bring them in line with custom fluid tanks. Mass of fluid tanks are:
@@ -18,5 +24,14 @@ Fluid mass in **prefab fluid tanks** is only 0.1 mass per liter while fluid mass
 
 ### Other
 Some other components in fluid category have their mass changed in favor of realism and gameplay balance.
+- Catalytic Converter: 1 to 5
+- Cryo Cooler: 4 to 40
+- Desalinator: 5 to 60
+- Hydrogen Electrolyser: 16 to 160
 - Air Scoop Intake 1x1: 1 to 4
 - Fluid Jet: 10 to 1000
+- Fluid Slot Port: 12 to 5
+
+### Some componens are made paintable and some got editor-only blue arrows:
+![paintableFluids](https://github.com/user-attachments/assets/d72ee858-926c-4b18-ab66-09da38975c55)
+![BlueArrows](https://github.com/user-attachments/assets/b8edc368-d970-4e14-8fed-de7247b83896)

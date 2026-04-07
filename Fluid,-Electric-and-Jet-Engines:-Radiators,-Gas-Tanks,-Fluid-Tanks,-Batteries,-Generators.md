@@ -38,3 +38,22 @@ Some other components in fluid category have their mass changed in favor of real
 
 ### Electric
 Mass of Batteries and Generators are doubled. Mass of Solar Cells are halved. Buoyancy surfaces are added to Batteries to create drag and buoyancy.
+
+### Jet Engines
+Mass of Jet engine components are increased:
+- Jet Combustion Chamber: 20 to 250
+- Jet Compressor: 20 to 600
+- Jet Duct Angle: 5 to 70
+- Jet Duct Cross: 5 to 70
+- Jet Duct Diagonal: 5 to 75
+- Jet Duct Straight: 3 to 25
+- Jet Duct T: 5 to 70
+- Jet Exhaust Afterburner: 10 to 140
+- Jet Exhaust Basic: 5 to 60
+- Jet Exhaust Rotating: 10 to 200
+- Large Jet Intake: 10 to y: x to 400
+- Small Jet Intake: 5 to 200
+- Jet Turbine Medium: 20 to 600
+- Jet Turbine Small: 15 to 400
+
+**Note:** Jet engines are too overpowered in Stormworks. To give an example, Pratt & Whitney F119, engine on the F22 Raptor, prduces 12000 kg of thrust. A jet engine in Stormworks produces over 3 times of that around 24 RPS and 10 times of that around 100 RPS. And it is not possible to nerf the jet engine by modding.

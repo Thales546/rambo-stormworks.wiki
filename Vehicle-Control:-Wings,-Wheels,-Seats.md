@@ -71,7 +71,7 @@ Passenger seats and beds receive a smaller mass increase, as they are considered
 - **Saddle Seat**: 5 to 84
 - **Space Seat**: 3 to 155
 
-This change makes them a significant contributor to the total vehicle mass.
+This change makes seats significant contributor to the total vehicle mass.
 
 Bottom of compact pilot seat, driver seat and passenger seat have new paintable surfaces. All seat backs are now passable like the passenger seat allowing free movement to rear. The physical shape of the voxel on flight stick of compact pilot seat is reduced to allow character to move with more freedom.
 

@@ -9,9 +9,22 @@ Some of the mass changes are to give an example:
 - Mineral Drill: 110 to 600
 - Vehicle Parachute: 5 to 40
 - Sail Anchor: 3 to 10 (Sails are 4 mass no matter the size)
+- Siren: 5 to 50
+- Sonar Noisemaker: 1 to 5
+- Mounted End-Effector: 10 to 3
 
-### Sensors
-Some components have had their mass increased in this category.
+Mass changes of winches:
+- Small Winch: 10 to 12
+- Medim Winch: 20 to 45
+- Large Winch: 100 to 160
+- Huge Winch: 400 to 600
+
+Buoyancy surfaces added to Large and Huge winches that creates drag and buoyancy.
+
+### Logic, Displays and Sensors
+Mesh is slightly shrinked for Microprocessors to avoid texture z-fighting. Square button on the Instrument Panel is made slightly smaller. Paintable sign and indicator blocks are made tileable.
+
+Some components have had their mass increased in Sensors category.
 - Radar (Basic): 10 to 40
 - Radar (AWACS): 1100 to 5000
 - Radar (Dish): 550 to 1000
@@ -21,6 +34,8 @@ Some components have had their mass increased in this category.
 - Sonar (Small): 10 to 60
 - Sonar (Medium): 50 to 500
 - Sonar (Large): 200 to 1800
+
+Buoyancy surfaces added to Radars that creates drag and buoyancy.
 
 ### Decorative
 The mass of both large and small tyres has been increased, and buoyancy surfaces have been added to them.

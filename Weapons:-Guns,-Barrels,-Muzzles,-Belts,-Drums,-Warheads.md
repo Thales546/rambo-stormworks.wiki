@@ -25,8 +25,20 @@ Almost every component in this category have their mass increased to realistic v
 ### Belts
 Autocannon belts do not hold ammo while the bigger cannon belts hold ammo. That is why autocannon belts are significantly lighter than the bigger cannon belts. I'm not going to write down the mass of every belt component here, but here are some examples:
 - Autocannon Belt (Straight): 3 (no change)
-- Battle Cannon Belt (Straight): 3 to 54
-- Artillery Cannon Belt (Straight): 4 to 270
-- Bertha Cannon Belt (Straight): 63 to 1080
+- Battle Cannon Belt (Straight): 3 to 54 (hidden mass: 1)
+- Artillery Cannon Belt (Straight): 4 to 270 (hidden mass: 1.5)
+- Bertha Cannon Belt (Straight): 63 to 1080 (hidden mass: 5)
 
 ### Gun Drums
+- Machine Gun Ammo Box: 5 (no change) (hidden mass: 2.5)
+- Machine Gun Ammo Box (Large): 20 (no change)
+- Autocannon Ammo Drum (Small): 10 to 80 (hidden mass: 5 if loaded with light autocannon, less for others)
+- Autocannon Ammo Drum (Medium): 20 to 190 (hidden mass: 10 if loaded with light autocannon, less for others)
+- Autocannon Ammo Drum (Large): 40 to 370 (hidden mass: 25 if loaded with light autocannon, less for others)
+
+### Warheads
+- Warhead (Small): 15 to 36
+- Warhead (Medium): 80 to 800
+- Warhead (Large): 400 to 4000
+- Warhead (EMP): 500 to 4500
+

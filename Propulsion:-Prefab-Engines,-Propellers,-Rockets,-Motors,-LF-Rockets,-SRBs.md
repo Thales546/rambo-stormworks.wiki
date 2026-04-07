@@ -1,13 +1,17 @@
 ### Prefab Engines
-The mass of prefab engines has been increased by 20× to achieve a more realistic level. Sound range is increased by 3 times.
+The mass of prefab engines has been increased by 20× to achieve a more realistic level. They now have buoyancy surfaces which creates drag and buoyancy.
 
 ### Propellers
 Because air and water drag are reduced, efficiency of propellers are lowered. Old and new efficiency values are:
-- Water propellers: 1 to 0.66
-- Aircraft propeller and tail rotor: 1 to 0.68
-- Ducted fans: 1 to 0.72
-- Rotor (light): 1.25 to 0.70
-- Rotor (others): 1.25 to 0.72
+- All water propellers: 1 to 0.65
+- Aircraft propeller: 1 to 0.65
+- Tail rotor: 1 to 0.64
+- Ducted fans: 1 to 0.68
+- Rotor (light): 1.25 to 0.66 (also sound changed to aircraft propeller)
+- Rotor (Small): 1.25 to 0.73
+- Rotor (Large): 1.25 to 0.75
+- Rotor Propeller (Small): 1.25 to 0.72
+- Rotor Propeller (Large): 1.25 to 0.74
 
 Their mass are increased as well and air propellers' sound range is increased by 10 times.
 

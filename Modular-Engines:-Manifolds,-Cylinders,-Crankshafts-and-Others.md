@@ -40,3 +40,5 @@ Cylinders becomes 60 mass per 1x1x1 voxel. This may sound too much at first glan
 - **Gearbox 3x3**: 9 to 180
 - **Gearbox 5x5**: 25 to 500
 - **Modular Engine Starter**: 1 to 8
+
+![alt](https://github.com/user-attachments/assets/077b973f-d230-442a-bbf8-8b731657f36a)

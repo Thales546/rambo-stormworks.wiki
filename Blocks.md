@@ -19,3 +19,6 @@ Weight (armor) block now has a mass of 50 mass, representing a similar relative 
 
 
 Also there is now a 500 mass weight block called **Static Block**. It is not a new component but reutilization of an old deprecated one. It can be useful for large ships and its default mass is 1. This is currently experimental, if it creates problems I may remove it.
+
+### Pipes
+Pipe T-Piece is made tileable.

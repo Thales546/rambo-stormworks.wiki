@@ -13,6 +13,8 @@
 - **4 to 8: [Specialist Equipment, Logic, Displays, Sensors and Decorative](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Specialist-Equipment,-Logic,-Displays,-Sensors-and-Decorative)**
 - **9 to 11: [Fluid, Electric and Jet Engines: Radiators, Gas Tanks, Fluid Tanks, Batteries, Generators](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Fluid,-Electric-and-Jet-Engines:-Radiators,-Gas-Tanks,-Fluid-Tanks,-Batteries,-Generators)**
 - **12: [Weapons: Guns, Barrels, Muzzles, Belts, Drums, Warheads](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Weapons:-Guns,-Barrels,-Muzzles,-Belts,-Drums,-Warheads)**
+- **13: [Modular Engines: Manifolds, Cylinders, Crankshafts and Others](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Modular-Engines:-Manifolds,-Cylinders,-Crankshafts-and-Others)**
+- **14: [Industry](url)
 ### Guides
 - [**Known Issues**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Known-Issues)
 - [**Modifying An Existing Vehicle**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Modifying-An-Existing-Vehicle)

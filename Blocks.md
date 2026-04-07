@@ -12,6 +12,9 @@ As a result, the mass of basic blocks has been reduced and standardized to 0.25 
 
 This standardization prevents unoptimized building practices, such as constructing walls from multiple 1×1 wedges instead of cubes simply because they were lighter. It removes the trade-off between lighter builds and better-optimized shapes, encouraging more consistent and optimized building.
 
+### Pipes
+Pipe T-Piece is made tileable.
+
 ### Weight Block(s)
 Weight (armor) block now has a mass of 50 mass, representing a similar relative increase to buoyancy changes and roughly corresponding to ~10 cm of steel armor in real-world terms.
 
@@ -19,6 +22,3 @@ Weight (armor) block now has a mass of 50 mass, representing a similar relative 
 
 
 Also there is now a 500 mass weight block called **Static Block**. It is not a new component but reutilization of an old deprecated one. It can be useful for large ships and its default mass is 1. This is currently experimental, if it creates problems I may remove it.
-
-### Pipes
-Pipe T-Piece is made tileable.

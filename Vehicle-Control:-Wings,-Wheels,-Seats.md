@@ -27,9 +27,25 @@ Similar to Wing section, control surfaces have higher mass and lift parameters p
 Control fins have higher lift parameters per voxel, but a much lower deflection angle.
 
 ### Wheels, tank wheels and skis
-Wheels now have buoyancy surfaces and they produce drag and provide buoyancy. Their mass are also increased but not as much as I wanted to. Because increasing their mass also makes them harder to accelerate with propulsive power. Also take note that wheels and skis have [hidden mass](https://steamcommunity.com/sharedfiles/filedetails/?id=3151175220). Mass of tank wheels (not the tank drive wheels) are increased to realistic levels since they do not affect the propulsive power.
+Wheels now have buoyancy surfaces and they produce drag and provide buoyancy. Their mass are also increased but not as much as I wanted to. Because increasing their mass also makes them harder to accelerate with propulsive power. Also take note that wheels and skis have [hidden mass](https://steamcommunity.com/sharedfiles/filedetails/?id=3151175220) and it changes by tyre radius.
+- **Ski**: 12 to 44 (hidden mass: 10)
+- **Ski (Small)**: 8 to 12 (hidden mass: 10)
+- **Wheel 3x3**: 10 to 14 (hidden mass: 7)
+- **Wheel 3x3 (Suspension)**: 15 to 24 (hidden mass: 7)
+- **Wheel 5x5**: 20 to 40 (hidden mass: 11.5)
+- **Wheel 5x5 (Suspension)**: 30 to 60 (hidden mass: 11.5)
+- **Wheel 7x7**: 40 to 100 (hidden mass: 17)
+- **Wheel 7x7 (Suspension)**: 60 to 150 (hidden mass: 17)
+- **Wheel 9x9**: 80 tp 240 (hidden mass: 21.5)
+- **Wheel 9x9 (Suspension)**: 120 to 360 (hidden mass: 21.5)
+- **Wheel Coaster**: 4 (no change) (hidden mass: 4) (added steering and bracket is paintable)
+- **Large Landing Wheel**: 8 to 32 (hidden mass: 32) (added steering and bracket is paintable)
+- **Medium Wheel**: 10 to 60 (hidden mass: 60)
+- **Small Wheel**: 5 to 16 (hidden mass: 16)
 
-Base part of wheels and tank wheels are paintable.
+Mass of tank wheels (not the tank drive wheels) are increased to realistic levels since they do not affect the propulsive power.
+
+Base part of wheels and tank wheels are now paintable.
 
 ### Seats and other components
 

@@ -56,4 +56,4 @@ Mass of Jet engine components are increased:
 - **Jet Turbine Medium**: 20 to 600
 - **Jet Turbine Small**: 15 to 400
 
-**Note:** Jet engines are too overpowered in Stormworks. To give an example, Pratt & Whitney F119, engine on the F22 Raptor, prduces 12000 kg of thrust. A jet engine in Stormworks produces over 3 times of that around 24 RPS and 10 times of that around 100 RPS. And it is not possible to nerf the jet engine by modding.
+**Note:** Jet engines are too overpowered in Stormworks. To give an example, Pratt & Whitney F119, engine on the F22 Raptor, produces 12000 kg of thrust. A jet engine in Stormworks produces over 3 times of that around 24 RPS and 10 times of that around 100 RPS. And it is not possible to nerf the jet engine by modding.

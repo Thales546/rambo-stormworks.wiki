@@ -17,7 +17,7 @@ Pressurized gas tanks need to be heavy to withstand internal pressure. Thus, the
 Gas mass in custom tanks have no mass and currently not possible to mod.
 
 ### Fluid Tanks
-Fluid mass in **prefab fluid tanks** is only 0.1 mass per liter while fluid mass in **custom fluid tanks** is 1 mass per liter with this mod. To keep them consistent, the mass of prefab fluid tanks has been increased to bring them in line with custom fluid tanks. Mass of fluid tanks are:
+Fluid mass in **prefab fluid tanks** is only 0.1 mass per liter and it can not change. Fluid mass in **custom fluid tanks** is 1 mass per liter with this mod. To make both tanks consistent, the mass of prefab fluid tanks has been increased to bring them in line with custom fluid tanks. Mass of fluid tanks are:
 - **Fluid Tank Small**: 1 to 30
 - **Fluid Tank Medium**: 6 to 176
 - **Fluid Tank Large**: 22 to 650

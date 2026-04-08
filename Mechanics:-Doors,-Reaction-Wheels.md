@@ -17,15 +17,13 @@ Mass and force of reaction wheels are increased. Mass of Clutch and Hardpoint Co
 
 - **Reaction Wheel (Small)**: 2 to 5
 - **Reaction Wheel (Medium)**: 15 to 36
-- **Reaction Wheel (Large)**: 80 to 320
+- **Reaction Wheel (Large)**: 80 to 320 (missing buoyancy surfaces are added)
 - **Hardpoint Connector Body**: 2 (no change) (mesh is shrinked very slightly to avoid texture z-fighting)
 - **Hardpoint Connector Attachment (also Round variant)**: 2 to 5
 - **Piston Suspension**: 20 to 5 (same for child part)
 - **Clutch**: 2 to 10
 
 <img src="https://github.com/user-attachments/assets/e576fc7d-9aaf-4277-9b41-67d5be9a0817" align="left" height="300">
-
-Missing buoyancy surfaces are added to Reaction Wheel (Large).
 
 Sound range and gain are increased for some components in this category: Linear Track, Compact Linear Track, Compact Robotic Pivot, Compact Velocity Pivot, Robotic Door Hinge, Robotic Hinge, Robotic Pivot (Power), Robotic Pivot (Fluid). Pneumatic Piston now has sound (but may not be heard at low speed.)
 

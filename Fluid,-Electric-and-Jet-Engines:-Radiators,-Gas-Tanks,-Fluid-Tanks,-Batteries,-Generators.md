@@ -36,6 +36,9 @@ Some other components in fluid category have their mass changed in favor of real
 
 ### Electric
 Mass of Batteries and Generators are doubled. Mass of Solar Cells are halved. Buoyancy surfaces are added to Batteries to create drag and buoyancy.
+- **Electric Battery Small**: 10 to 20
+- **Electric Battery Medium**: 60 to 120
+- **Electric Battery Large**: 800 to 1600
 
 ### Jet Engines
 Mass of Jet engine components are increased:

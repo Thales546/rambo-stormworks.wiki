@@ -32,7 +32,7 @@ Some other components in fluid category have their mass changed in favor of real
 - **Fluid Jet**: 10 to 1000
 - **Fluid Slot Port**: 12 to 5
 
-#### Some componens are made paintable and some got editor-only blue arrows:
+**Some componens are made paintable and some got editor-only blue arrows:**
 ![paintableFluids](https://github.com/user-attachments/assets/d72ee858-926c-4b18-ab66-09da38975c55)
 ![BlueArrows](https://github.com/user-attachments/assets/b8edc368-d970-4e14-8fed-de7247b83896)
 

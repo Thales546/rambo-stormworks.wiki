@@ -6,7 +6,7 @@ Ships will have a shorter draft, making it easier to achieve natural stability b
 ### How is vehicle compatibility?
 Although it is not impossible, due to differences in almost all physics-related aspects—mass, propulsion, buoyancy, drag, etc.—**it is not advised to make a vehicle compatible with both modded and stock setups**.
 
-Since the mod only modifies stock components and does not add new ones, the same vehicle can function with or without the mod. No new voxels were added or removed, logic nodes are same (with the exception of added steering node to coaster and landing wheel), which ensures two-way compatibility. This means if you build a vehicle with the mod enabled and later load it without the mod, it will not lose any components or logic connections.
+Since the mod only modifies stock components and does not add new ones, the same vehicle can function with or without the mod. No new voxels were added or removed, logic nodes are same, which ensures two-way compatibility. This means if you build a vehicle with the mod enabled and later load it without the mod, it will not lose any components or logic connections.
 
 There are changes on paintable & buoyancy surfaces and few voxel physics shapes and they will be listed on a later pages. For example, if 1x2 wedge’s diagonal face is used as part of fluid tank interior, the tank’s capacity will shrink by using this mod. Because basic blocks (except 1x1s) are now filled to improve buoyancy and reduce drag.
 

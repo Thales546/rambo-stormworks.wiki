@@ -7,7 +7,7 @@ Because air and water drag are reduced, efficiency of propellers are lowered. Ol
 - **Aircraft propeller**: 1 to 0.65
 - **Tail rotor**: 1 to 0.64
 - **Ducted fans**: 1 to 0.68
-- **Rotor (light)**: 1.25 to 0.66 (also sound changed to aircraft propeller)
+- **Rotor (light)**: 1.25 to 0.66 (sound changed to aircraft propeller)
 - **Rotor (Small)**: 1.25 to 0.73
 - **Rotor (Large)**: 1.25 to 0.75
 - **Rotor Propeller (Small)**: 1.25 to 0.72

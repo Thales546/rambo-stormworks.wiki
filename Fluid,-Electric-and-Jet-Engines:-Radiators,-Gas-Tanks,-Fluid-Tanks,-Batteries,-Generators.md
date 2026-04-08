@@ -29,7 +29,7 @@ Some other components in fluid category have their mass changed in favor of real
 - **Desalinator**: 5 to 60
 - **Hydrogen Electrolyser**: 16 to 160
 - **Air Scoop Intake 1x1**: 1 to 4
-- **Fluid Jet**: 10 to 1000
+- **Fluid Jet**: 10 to 1000 (added buoyancy surfaces)
 - **Fluid Slot Port**: 12 to 5
 
 **Some componens are made paintable and some got editor-only blue arrows:**

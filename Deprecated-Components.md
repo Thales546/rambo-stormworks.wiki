@@ -1,4 +1,4 @@
-Deprecated componens are modified as well. Rotors are nerfed and masses are increased for some components.
+Deprecated components are modified as well. Rotors are nerfed and masses are increased for some components.
 
 - **Static Block**: 1 to 500 (**undeprecated** and used as heavier weight block)
 - **Heavy Rotor**: 10 to 300 (efficiency reduced from 1.00 to 0.70)

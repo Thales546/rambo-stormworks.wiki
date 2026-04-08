@@ -38,8 +38,8 @@ Wheels now have buoyancy surfaces and they produce drag and provide buoyancy. Th
 - **Wheel 7x7 (Suspension)**: 60 to 150 (hidden mass: 17)
 - **Wheel 9x9**: 80 tp 240 (hidden mass: 21.5)
 - **Wheel 9x9 (Suspension)**: 120 to 360 (hidden mass: 21.5)
-- **Wheel Coaster**: 4 (no change) (hidden mass: 4) (added steering and bracket is paintable)
-- **Large Landing Wheel**: 8 to 32 (hidden mass: 32) (added steering and bracket is paintable)
+- **Wheel Coaster**: 4 (no change) (hidden mass: 4) (bracket is paintable)
+- **Large Landing Wheel**: 8 to 32 (hidden mass: 32) (bracket is paintable)
 - **Medium Wheel**: 10 to 60 (hidden mass: 60)
 - **Small Wheel**: 5 to 16 (hidden mass: 16)
 

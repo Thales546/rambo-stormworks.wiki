@@ -6,7 +6,7 @@ If a vehicle becomes too heavy, consider removing unnecessary weight, such as we
 Keep in mind that seats are heavier because they represent the character/passenger mass.
 
 ### Upgrade powerplant
-Because water and air propeller efficiencies are nerfed, vehicles may require more power. Running the engine at higher RPS, adding supercharger to a modular engine or increasing the size of engine are options. Jet Engine and Fluid Jet efficiencies are same because I couldn't change them.
+Because water and air propeller efficiencies are nerfed and their mass is increased, vehicles usually require more power. Running the engine at higher RPS, adding supercharger to a modular engine or increasing the size of engine are the options.
 
 ### Reduce fuel amount
 Fuel in custom tanks is now 5× heavier, 1 mass per liter, and the mass of prefab tanks has been increased accordingly. Seriously consider reducing the amount of fuel carried to save weight. The same applies to other fluids that must be carried, such as water for extinguishing forest fires.

@@ -45,7 +45,7 @@ Wheels now have buoyancy surfaces and they produce drag and provide buoyancy. Th
 - **Medium Wheel**: 10 to 60 (hidden mass: 60)
 - **Small Wheel**: 5 to 16 (hidden mass: 16)
 
-Mass of tank wheels are increased to realistic levels since they do not affect the propulsive power. But mass of Tank Drive Wheels are not changed because increasing their mass affects the acceleration too much.
+Mass of **Tank Wheels** are increased to realistic levels since they do not affect the propulsive power. But mass of **Tank Drive Wheels** are not changed because increasing their mass affects the acceleration too much.
 
 - **Tank Wheel (Small)**: 20 to 100 (hidden mass: 8)
 - **Tank Wheel (Small/Wide)**: 25 to 200 (hidden mass: 8)

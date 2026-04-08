@@ -35,6 +35,7 @@ Autocannon belts do not hold ammo while the bigger cannon belts hold ammo. That 
 - **Autocannon Ammo Drum (Small)**: 10 to 80 (hidden mass: 5 if loaded with light autocannon, less for others)
 - **Autocannon Ammo Drum (Medium)**: 20 to 190 (hidden mass: 10 if loaded with light autocannon, less for others)
 - **Autocannon Ammo Drum (Large)**: 40 to 370 (hidden mass: 25 if loaded with light autocannon, less for others)
+
 Also buoyancy surfaces are added to Ammo Drums which creates drag and buoyancy.
 
 ### Warheads

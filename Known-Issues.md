@@ -1,9 +1,9 @@
-### Loading a save
+### Loading the save twice
 - Loading a save that uses modded physics (game_constants.xml), requires loading the save twice.
 - After playing with the modded physics, loading a save that uses stock physics requires restarting the game.
 
 ### Jet engine is OP
-I would like to nerf jet engine, if you know there is a way let me know.
+Air and water propellers are nerfed but jet engine can't be nerfed. If you know there is a way let me know.
 
 ### Wheels and tank drive wheels
 Increasing mass of wheels is making them too hard to accelerate. So their masses are not as high as should be.

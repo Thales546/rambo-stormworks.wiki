@@ -1,6 +1,7 @@
 ## CONTENT
 ### About
 - [**Home**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki)
+- [**Basic Setup**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Basic-Setup-for-Physics-Overhaul-Mod)
 - [**FAQ**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/FAQ)
 ### Physics
 - [**Mass = Kg?**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mass-=-Kg%3F)

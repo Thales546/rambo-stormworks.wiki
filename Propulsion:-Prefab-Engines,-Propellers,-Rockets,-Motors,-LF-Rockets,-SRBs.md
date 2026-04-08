@@ -1,5 +1,8 @@
 ### Prefab Engines
 The mass of prefab engines has been increased by 20× to achieve a more realistic level. They now have buoyancy surfaces which creates drag and buoyancy.
+- **Small Engine**: 30 to 600
+- **Medium Engine**: 80 to 1600
+- **Large Engine**: 400 to 8000
 
 ### Propellers
 Because air and water drag are reduced, efficiency of propellers are lowered. Old and new efficiency values are:

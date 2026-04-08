@@ -1,7 +1,5 @@
 ### Radiators
-The mass of radiators has been increased to more realistic levels, while heat exchangers remain at their default values. This is because, in comparison testing, radiators are more efficient: the 5×3 Air–Liquid Heat Exchanger performs only slightly better than the Fluid Heat Radiator despite being five times larger.
-
-Mass changes:
+The mass of radiators has been increased to more realistic levels, while heat exchangers remain at their default values. This is because, in comparison testing, radiators are more efficient: the 5×3 Air–Liquid Heat Exchanger performs only slightly better than the Fluid Heat Radiator despite being five times larger. Mass changes are:
 - **Fluid Heat Radiator**: 10 to 33
 - **Fluid Heat Sink**: 18 to 55
 - **Fluid Heat Radiator 3x3 (Electric)**: 10 to 41

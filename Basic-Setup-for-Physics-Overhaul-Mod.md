@@ -1,4 +1,4 @@
-1. **Subscribe** to the mod in Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3642110346
+1. **Subscribe** to Physics Overhaul mod in Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3642110346
 2. Launch Stormworks and click **New Game**
 3. Click **Enabled Mods**
 4. Switch to **Workshop** tab

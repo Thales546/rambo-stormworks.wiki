@@ -41,7 +41,7 @@ Mass of Batteries and Generators are doubled. Mass of Solar Cells are halved. Bu
 - **Electric Battery Large**: 800 to 1600
 
 ### Jet Engines
-Mass of Jet engine components are increased:
+Mass of Jet engine components are increased. Buoyancy surfaces are added to jet components to reflect their shape. It is now easy to seal it without putting the entire engine in enclosed compartment.
 - **Jet Combustion Chamber**: 20 to 250
 - **Jet Compressor**: 20 to 600
 - **Jet Duct Angle**: 5 to 70

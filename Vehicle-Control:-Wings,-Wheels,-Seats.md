@@ -27,6 +27,8 @@ Similar to Wing section, control surfaces have higher mass and lift parameters p
 Control fins have higher lift parameters per voxel, but a much lower deflection angle.
 
 ### Wheels, tank wheels and skis
+<img src="https://github.com/user-attachments/assets/ac962d12-b529-45c4-b0d3-741390977e3d" align="right" width="500" />
+
 Wheels now have buoyancy surfaces and they produce drag and provide buoyancy. Their mass are also increased but not as much as I wanted to. Because increasing their mass also makes them harder to accelerate with propulsive power. Also take note that wheels and skis have [hidden mass](https://steamcommunity.com/sharedfiles/filedetails/?id=3151175220) and it changes by tyre radius.
 - **Ski**: 12 to 44 (hidden mass: 10)
 - **Ski (Small)**: 8 to 12 (hidden mass: 10)

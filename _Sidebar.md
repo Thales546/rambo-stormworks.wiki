@@ -6,7 +6,7 @@
 ### Physics
 - [**Mass = Kg?**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mass-=-Kg%3F)
 - [**Buoyancy, Water and Air Drag**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Game-Constants)
-### Component Categories
+### Component Changes in Categories
 - **0: [Blocks](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Blocks)**
 - **1: [Vehicle Control: Wings, Wheels, Seats](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control:-Wings,-Wheels,-Seats)**
 - **2: [Mechanics: Doors, Reaction Wheels](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mechanics:-Doors,-Reaction-Wheels)**

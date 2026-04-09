@@ -1,4 +1,4 @@
-In thise guide I will try to give general tips about physics in Stormworks.
+In this guide I will try to give general tips about physics or few other things in Stormworks.
 
 ### Sub Bodies
 
@@ -6,4 +6,10 @@ In thise guide I will try to give general tips about physics in Stormworks.
 ### Buoyancy surface continuity on body
 
 
-### 
+### Wheel grip
+
+
+### Steering with differential brake
+
+
+### Flywheel

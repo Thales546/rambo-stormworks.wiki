@@ -10,6 +10,9 @@ Since the mod only modifies stock components and does not add new ones, the same
 
 There are changes on paintable & buoyancy surfaces and few voxel physics shapes and they will be listed on a later pages. For example, if 1x2 wedge’s diagonal face is used as part of fluid tank interior, the tank’s capacity will shrink by using this mod. Because basic blocks (except 1x1s) are now filled to improve buoyancy and reduce drag.
 
+### Why aren’t the new paintable surfaces a separate mod?
+Some components with the new paintable surfaces also include regular surfaces (such as basic blocks), which required modifications to their definition files. Features like hat (NPC) selection for passenger seats and beds also required definition file changes. Similarly, the Physics Overhaul involves mass adjustments in these same definition files. As a result, separating these into different mods would make them incompatible with each other.
+
 ### Is it possible to upload a vehicle made with this mod to Steam workshop?
 Yes, it is possible, and it will not lose the additional paint options provided by the mod. After building and saving your vehicle with the mod enabled, load a non-modded save (no need to relaunch the game), then upload the vehicle to the Steam Workshop.
 

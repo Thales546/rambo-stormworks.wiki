@@ -17,13 +17,13 @@ Adding extra weight on aircraft for speed or stability is common practice in Sto
 Even though components are heavier overall, large ships may require more mass because of 5 to 10 times higher buoyancy. The old un-deprecated Static Block is now 500 mass weight block that can be handy for ships.
 
 ### Upgrade powerplant
-Because water and air propeller efficiencies are nerfed and their mass is increased, vehicles usually require more power. Running the engine at higher RPS, adding supercharger to a modular engine or increasing the size of engine are the options.
+Because water and air propeller efficiencies are nerfed and vehicles are heavier, they usually require more power. Running the engine at higher RPS, adding supercharger to a modular engine or increasing the size of engine are the options.
 
 ### Reduce fuel amount
 Fuel in custom tanks is now 1 mass per liter (0.2 mass with stock physics), and the mass of prefab tanks has been increased accordingly. Seriously consider reducing the amount of fuel carried to save weight. The same applies to other fluids that must be carried, such as water in water bomber aircraft.
 
 ### Tanker truck
-Fluid mass in tanker trucks can cause more severe impact on wheel suspensions. So, add weight to truck to fix this problem.
+Fluid mass in tanker trucks may cause more severe impact than before on wheel suspensions. Increase weight of the truck to fix this problem.
 
 ### Wings and control surfaces
 The effective surface area of wings, control surfaces, and fins has been increased overall and made proportional to their sizes. Check the [Wings](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control:-Wings,-Wheels,-Seats#wings) page, especially the increase on Wing Front Section (Small) is greater than others that may impact your aircraft's center of lift.
@@ -35,13 +35,13 @@ The center of mass may shift as a result of the component mass rebalance (heavy 
 Because vehicle shape now plays a bigger role in drag reduction, vehicles with sealed interiors and few or no XML-edited shapes benefit the most. Aerodynamic nose cone makes no difference with stock aerodynamics but makes big difference with Physics Overhaul mod.
 
 ### Buoyancy surface changes
-
-- Walls of enclosed volume made of 1x2, 1x4 wedges will shrink. See [Blocks](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Blocks) page for details.
+Buoyancy surface changes may affect the enclosed volumes in these cases:
+- If the walls are made of 1x2, 1x4 wedges, the internal volume of that enclosed space will shrink. See [Blocks](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Blocks) page for details.
 - Minor changes on some Wing sections, see [Wings](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control:-Wings,-Wheels,-Seats) page for details.
 - Wheels, except tank and train wheels, now have buoyancy surfaces, see [Wheels](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Vehicle-Control:-Wings,-Wheels,-Seats#wheels-tank-wheels-and-skis) page for details.
 - Skis
 - Tyres
 - Compact Pilot, Driver and Passenger seats' bottom surfaces
 
-### Cosmetic changes
-See [TODO](TODO) for full list of changes.
+### Paint
+There are new paint options for a lot of components. As a result some surfaces of those components may appear white or other color.

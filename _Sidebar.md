@@ -1,7 +1,6 @@
 ## CONTENT
 ### About
 - [**Home**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki)
-- [**Basic Setup**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Basic-Setup-for-Physics-Overhaul-Mod)
 - [**FAQ**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/FAQ)
 ### Physics
 - [**Mass = Kg?**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Mass-=-Kg%3F)
@@ -18,6 +17,7 @@
 - **14 to 15: [Industry and Windows](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Industry-and-Windows)**
 - **[Deprecated Components](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Deprecated-Components)**
 ### Guides
+- [**Basic Setup**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Basic-Setup-for-Physics-Overhaul-Mod)
 - [**Modifying An Existing Vehicle**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Modifying-An-Existing-Vehicle)
 - [**TODO: General Vehicle Building Tips**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/General-Vehicle-Building-Tips)
 - [**Preset Vehicles**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Preset-Vehicles)

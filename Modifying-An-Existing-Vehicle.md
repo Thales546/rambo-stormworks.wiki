@@ -1,9 +1,12 @@
 This basic guide helps you to modify existing vehicles to use with this mod.
 
 ### Reduce mass
-If a vehicle becomes too heavy, consider removing unnecessary weight, such as weight blocks or battle cannon barrels if there are any. Many components are now heavier overall, while some large ships may be less affected since they are built mostly from basic blocks.
+Engine components, seats (because they represent the character/passenger mass) and fuel are much heavier than before. Forget about having an engine with too many cylinders only to run it at very low RPS. Also forget about carrying huge amounts of fuel or too many seats. Electric motors, generators, batteries are heavier, weight block is 50 mass, check component mass before placing.
 
-Keep in mind that seats are heavier because they represent the character/passenger mass.
+Adding extra weight on aircraft for speed or stability is common practice in Stormworks, but now with Physics Overhaul mod, there is usually no need. Thus, remove unnecessary weight blocks (or battle cannon barrels..etc) if your vehicle is heavier than it should be. Large ships may be less affected since they are built mostly from basic blocks.
+
+### Increase mass
+
 
 ### Upgrade powerplant
 Because water and air propeller efficiencies are nerfed and their mass is increased, vehicles usually require more power. Running the engine at higher RPS, adding supercharger to a modular engine or increasing the size of engine are the options.

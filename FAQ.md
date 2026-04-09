@@ -24,7 +24,7 @@ Yes, there are certain limitations and I tried to workaround them:
 - The mass of fluid in custom tanks is always double the mass of the same fluid in the sea. Although this is a limitation, it is most likely the requirement for sinking mechanic due to thick block size. I have no complaints here.
 - The mass of fluid in prefab tanks (both fluid and gas tanks) is 0.1 mass per liter and it can't be changed. So, I increased the mass of these prefab tanks.
 - Gas mass in custom gas tanks is zero. This is a bug but probably won't be fixed. As a workaround, I increased the mass of Liquid Fuel Rockets further.
-- Many components have hidden mass; they are mostly the moving ones (not the multibody components) such as doors, wheels or the ones with inventory such as ammo drum and duct. Check my guide for them for more details: https://steamcommunity.com/sharedfiles/filedetails/?id=3151175220
+- Many components have hidden mass; they are mostly the moving ones (not the multibody components) such as doors, wheels or the ones with inventory such as ammo drum and duct. Check my [**guide**](https://steamcommunity.com/sharedfiles/filedetails/?id=3151175220) for them for more details.
 
 ### Why does it change component mass and propulsion instead of being only a game_constants (buoyancy, air/water drag..etc) mod?
 Stock vehicles are usually overpowered unless they deliberately built with modest powerplants and weight blocks, which runs counter to challenging design. **Overpowered vehicles can reach extreme speeds if there was not extreme drag as well**. Therefore, in my opinion, a physics mod for Stormworks needs component mass and propulsion rebalancing to make a meaningful shift toward realism.

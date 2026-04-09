@@ -1,7 +1,7 @@
 ### Is Physics Overhaul mod right for you?
-With this mod, some aspects of vehicle design become more challenging, while others become easier. Aircrafts will be able to carry less fuel and payload and will require more powerful engines. There is now a strong incentive to build airplanes, which are far more capable than helicopters thanks to the lift provided by their wings.
+With this mod, some aspects of vehicle design become more challenging, while others become easier. Aircrafts will be able to carry less fuel and payload and will require more powerful engines. There is now a real incentive to build airplanes, which are far more capable for cargo hauling than helicopters thanks to the lift provided by their wings.
 
-Ships will have a shorter draft, making it easier to achieve natural stability by using ballast or weight blocks. Streamlined basic blocks generate less drag and sealed interiors are more important for reducing drag. Offset thrust is also less problematic.
+Ships will have a shorter draft, making it easier to achieve natural stability by using ballast or weight blocks. Streamlined basic blocks generate less drag and sealed interiors are more important for reducing drag. Offset thrust is also less problematic especially for seaplanes.
 
 ### How is vehicle compatibility?
 Although it is not impossible, due to differences in almost all physics-related aspects—mass, propulsion, buoyancy, drag, etc.—**it is not advised to make a vehicle compatible with both modded and stock setups**.
@@ -13,9 +13,9 @@ There are changes on paintable & buoyancy surfaces and few voxel physics shapes 
 ### Is it possible to upload a vehicle made with this mod to Steam workshop?
 Yes, it is possible, and it will not lose the additional paint options provided by the mod. After building and saving your vehicle with the mod enabled, load a non-modded save (no need to relaunch the game), then upload the vehicle to the Steam Workshop.
 
-### Are there any limitations on modding that prevents certain things?
+### Are there modding limitations that restrict how certain aspects can be modified?
 Yes, there are certain limitations and I tried to workaround them:
-- Jet engines can't be nerfed unlike propellers. So, there is "extra" aerodynamic drag beyond 150 m/s to prevent jets to go too fast.
+- Jet engines can't be nerfed unlike propellers.
 - Water jet can't be nerfed, making it advantageous than water propellers which are nerfed by 35 percent.
 - Increasing the mass of Wheels and Tank Drive Wheels directly affects their acceleration, so their mass could not be increased as much as desired.
 - The mass of fluid in custom tanks is always double the mass of the same fluid in the sea. Although this is a limitation, it is most likely the requirement for sinking mechanic due to thick block size. I have no complaints here.

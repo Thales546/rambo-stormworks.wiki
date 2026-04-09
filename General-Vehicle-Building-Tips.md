@@ -1,4 +1,4 @@
-In this guide I will try to give general tips about physics or few other things when building vehicles in Stormworks.
+In this guide I will try to give general tips about physics or few other things for building vehicles in Stormworks.
 
 ### Sub Bodies
 

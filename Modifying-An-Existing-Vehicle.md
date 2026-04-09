@@ -44,4 +44,4 @@ Buoyancy surface changes may affect the enclosed volumes in these cases:
 - Compact Pilot, Driver and Passenger seats' bottom surfaces
 
 ### Paint
-There are new paint options for a lot of components. As a result some surfaces of those components may appear white or other color.
+There are new paint options for a lot of components. As a result some surfaces of those components may appear white or other color. Thus, you may need to paint those.

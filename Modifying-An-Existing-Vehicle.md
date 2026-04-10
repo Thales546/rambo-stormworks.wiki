@@ -13,7 +13,7 @@ Engine components, seats (because they represent the character/passenger mass) a
 
 Adding extra weight on aircraft for speed or stability is common practice in Stormworks, but now with Physics Overhaul mod, there is usually no need. Thus, remove unnecessary weight blocks (or battle cannon barrels..etc) if your vehicle is heavier than it should be. Large ships may be less affected since they are built mostly from basic blocks.
 
-### Increase mass
+### Or increase mass
 Even though components are heavier overall, large ships may require more mass because of 5 to 10 times higher buoyancy. The old un-deprecated Static Block is now 500 mass weight block that can be handy for ships.
 
 ### Upgrade powerplant

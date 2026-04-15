@@ -15,7 +15,12 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 - Basic building blocks and few dozen other components have better buoyancy (aerodynamic) surfaces which reflect their shape.
 - Component mass rebalance; heavier engine components, weapons, seats, fuel; lighter basic blocks..etc.
 - No new components but stock components are modified with compatibility in mind. You can load and run your stock vehicles without voxel or logic mismatch.
-- Cosmetic changes: Fixed a lot of texture z-fighting by shrinking meshes very slightly, many components are now paintable such as weapons, few sound changes and static NPCs on passenger seats/beds.
+- Cosmetic changes:
+  - New paintable surfaces for lots of components such as weapons, control surfaces and engine components,
+  - Editor only arrows or indicators for some components such as impeller pumps and catalytic converter,
+  - Fixed many texture z-fighting by shrinking meshes very slightly,
+  - Static NPCs on passenger seats/beds via Hat selection,
+  - Few sound and sound volume changes.
 ***
 **Below image is comparison between stock and modded buoyancy:**
 ![GooseCompare](https://github.com/user-attachments/assets/013e22c4-ddc2-4ae1-be21-d7b889ee25da)

@@ -18,7 +18,7 @@ Welcome to the StormworksPhysicsOverhaul wiki!
 - Cosmetic changes:
   - New paintable surfaces for lots of components such as weapons, control surfaces and engine components,
   - Editor only arrows or indicators for some components such as impeller pumps and catalytic converter,
-  - Fixed many texture z-fighting by shrinking meshes very slightly,
+  - Fixed many texture z-fighting by shrinking meshes very slightly (especially for XML-edits),
   - Static NPCs on passenger seats/beds via Hat selection,
   - Few sound and sound volume changes.
 ***

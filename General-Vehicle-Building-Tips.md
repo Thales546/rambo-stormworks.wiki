@@ -16,7 +16,7 @@ When a vehicle body has a gap, it produces many problems such as not-working eng
 High grip is usually required for cars but may not be ideal for light airplanes. If the aircraft can't accelerate fast enough for takeoff, consider reducing wheel grip.
 
 ### Steering with differential brake
-Wheel coaster is often favourite wheel for aircrafts but lack of steering forces players to add another pivot for steering which causes chain of sub-bodies if it is also retractable or has piston suspension. Steering with differential brake can be a better option for steering in some cases.
+Wheel coaster is often favourite wheel for aircrafts but lack of steering forces players to add another pivot for steering which causes chain of sub-bodies if it is also retractable or has piston suspension. Steering with differential brake can be a better option for steering in some cases such as weak/collapsing sub-body.
 
 ### Flywheel
 Flywheel is often not required but sometimes necessary for large modular engines to run properly.

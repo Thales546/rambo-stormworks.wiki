@@ -1,7 +1,7 @@
 This basic guide helps you to modify existing vehicles to use with this mod.
 
 ### Remove exploits
-This mod aims to create physics in order to remove the **need** for these exploits;
+This mod aims to overhaul physics in order to remove the **need** for these exploits;
 - **Swarm of pivots filling enclosed volume to improve buoyancy**: Bad for CPU performance and the buoyancy gain is not that significant.
 - **Pivot pushing wheel up to float over water**: Adds complexity to vehicle and does not function as good as natural buoyancy.
 - **Negative fin factor**: This exploit is used to reduce drag, but while it reduces drag at certain direction, it increases drag at another direction which often causes issues. Also fine tuning it is not easy that may cause your aircraft to accelerate without any propulsion at higher altitudes where air drag is reduced.

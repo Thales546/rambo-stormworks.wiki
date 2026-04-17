@@ -1,4 +1,4 @@
-Welcome to the **Lex Physica** - A physics overhaul mod for Stormworks wiki!
+Welcome to the **Lex Physica - A physics overhaul mod for Stormworks** wiki!
 
 # It is currently work in progress.
 

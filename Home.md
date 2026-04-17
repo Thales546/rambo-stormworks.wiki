@@ -4,7 +4,7 @@ Welcome to the **Lex Physica - A physics overhaul mod for Stormworks** wiki!
 
 - Get [Lex Physica](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090)
 - Join [Discord](https://discord.gg/DSMWtpKgYH)
-- You can create [Issues](https://github.com/Thales546/StormworksPhysicsOverhaul/issues) for feedback and suggestions.
+- Create [Issues](https://github.com/Thales546/StormworksPhysicsOverhaul/issues) for feedback and suggestions
 ***
 ## Key Highlights
 - 5 to 10 times higher buoyancy

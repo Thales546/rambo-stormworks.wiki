@@ -14,9 +14,12 @@ You may ask why buoyancy is set to 0.5 mass/L instead of the realistic 1 mass/L.
 
 Although 0.5 mass/L represents only half of real-world water density, most vehicles are still significantly lighter than their real-life counterparts—even with the increased component mass. Additionally, having double fluid mass in enclosed volumes is essential for ship sinking behavior in Stormworks because of thick block volumes and lack of structural integrity.
 
-<img src="https://github.com/user-attachments/assets/165bdbeb-7c64-4eca-a638-5a8c60f3639c" align="right" width="300" />
+<img src="https://github.com/user-attachments/assets/013e22c4-ddc2-4ae1-be21-d7b889ee25da" width="800" />
 
 ### Water drag
+
+<img src="https://github.com/user-attachments/assets/165bdbeb-7c64-4eca-a638-5a8c60f3639c" align="right" width="300" />
+
 Water drag is currently same as before. However increased buoyancy allows water vehicles to have a shorter draft, which reduces drag. Additionally, filling the interiors of basic blocks (except 1×1s which are already filled) with buoyancy surfaces significantly lowers drag. Water propellers are nerfed by %35 in combination with significantly increased mass of vehicles.
 
 ### Air drag with pressure/suction

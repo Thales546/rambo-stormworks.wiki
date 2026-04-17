@@ -14,7 +14,7 @@ You may ask why buoyancy is set to 0.5 mass/L instead of the realistic 1 mass/L.
 
 Although 0.5 mass/L represents only half of real-world water density, most vehicles are still significantly lighter than their real-life counterparts—even with the increased component mass. Additionally, having double fluid mass in enclosed volumes is essential for ship sinking behavior in Stormworks because of thick block volumes and lack of structural integrity.
 
-<img src="https://github.com/user-attachments/assets/013e22c4-ddc2-4ae1-be21-d7b889ee25da" width="800" />
+<img src="https://github.com/user-attachments/assets/013e22c4-ddc2-4ae1-be21-d7b889ee25da"/>
 
 ### Water drag
 

@@ -17,7 +17,7 @@
 - **14 to 15: [Industry and Windows](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Industry-and-Windows)**
 - **[Deprecated Components](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Deprecated-Components)**
 ### Guides
-- [**Basic Setup for Physics Overhaul Mod**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Basic-Setup-for-Physics-Overhaul-Mod)
+- [**Basic Setup for Lex Physica**](https://github.com/Thales546/LexPhysica/wiki/Basic-Setup-for-Lex-Physica-Mod)
 - [**Modifying An Existing Vehicle**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Modifying-An-Existing-Vehicle)
 - [**General Vehicle Building Tips**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/General-Vehicle-Building-Tips)
 - [**Preset Vehicles**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Preset-Vehicles)

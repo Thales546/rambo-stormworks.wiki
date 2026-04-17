@@ -20,6 +20,3 @@ Lex Physica is a physics overhaul mod for Stormworks which improves buoyancy and
   - Fixed many texture z-fighting by shrinking meshes very slightly (especially for XML-edits),
   - Static NPCs on passenger seats/beds via Hat selection,
   - Few sound and sound volume changes.
-***
-**Below image is comparison between stock and modded buoyancy:**
-![GooseCompare](https://github.com/user-attachments/assets/013e22c4-ddc2-4ae1-be21-d7b889ee25da)

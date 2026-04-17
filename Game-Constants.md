@@ -18,7 +18,7 @@ Although 0.5 mass/L represents only half of real-world water density, most vehic
 
 ### Water drag
 
-<img src="https://github.com/user-attachments/assets/165bdbeb-7c64-4eca-a638-5a8c60f3639c" align="right" width="300" />
+<img src="https://github.com/user-attachments/assets/165bdbeb-7c64-4eca-a638-5a8c60f3639c" align="right" width="200" />
 
 Water drag is currently same as before. However increased buoyancy allows water vehicles to have a shorter draft, which reduces drag. Additionally, filling the interiors of basic blocks (except 1×1s which are already filled) with buoyancy surfaces significantly lowers drag. Water propellers are nerfed by %35 in combination with significantly increased mass of vehicles.
 

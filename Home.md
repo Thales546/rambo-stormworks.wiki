@@ -1,14 +1,13 @@
-Welcome to the **Lex Physica - A physics overhaul mod for Stormworks** wiki!
+## Welcome to the Lex Physica wiki!
 
-# It is currently work in progress.
+Lex Physica is a physics overhaul mod for Stormworks which improves buoyancy and aerodynamics, rebalances component mass and thrust, adds new paintable surfaces and more.
 
-- Get [Lex Physica](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090)
+- Get [Lex Physica](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) (It is currently work in progress.)
 - Join [Discord](https://discord.gg/DSMWtpKgYH)
 - Create [Issues](https://github.com/Thales546/StormworksPhysicsOverhaul/issues) for feedback and suggestions
 ***
 ## Key Highlights
-- 5 to 10 times higher buoyancy
-- 5 to 10 times higher fluid mass in enclosed volumes
+- 5 to ten 10 higher buoyancy and fluid mass in enclosed volumes
 - Component mass rebalance; significantly heavier engine components, weapons, seats, fuel; lighter basic blocks..etc.
 - Nerfed propulsion, more realistic thrust-to-weight ratios
 - Higher airspeed is achievable with less propulsion.

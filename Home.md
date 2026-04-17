@@ -2,7 +2,7 @@ Welcome to the **Lex Physica - A physics overhaul mod for Stormworks** wiki!
 
 # It is currently work in progress.
 
-- Get [Lex Physica](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) for Stormworks from Steam Workshop
+- Get [Lex Physica](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090)
 - Join [Discord](https://discord.gg/DSMWtpKgYH)
 - You can create [Issues](https://github.com/Thales546/StormworksPhysicsOverhaul/issues) for feedback and suggestions.
 ***

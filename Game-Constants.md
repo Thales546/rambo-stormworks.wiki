@@ -23,7 +23,7 @@ Water drag is currently same as before. However increased buoyancy allows water 
 
 Air drag that is affecting buoyancy surfaces is increased. This means vehicle shape is far more important for keeping air drag low. Sealed interiors benefit from this change.
 
-This is the result of hundreds of test flights with various aerodynamic constants and aircrafts. The craft below can be downloaded from Steam workshop.
+This is the result of hundreds of test flights with various aerodynamic constants and aircrafts. The aircraft below can be downloaded from Steam workshop.
 
 As you can see in the below image, with stock settings, speed is mostly same with all ten configurations. With the modded settings, aerodynamic nose cone makes big difference as well as landing gear position. The pointier nose however is slightly slower than the pointy nose. Even though it is made of 1x4 blocks, the actual buoyancy surfaces of 1x4 blocks are still made of 1x1 surfaces. Also considering bigger overall size, its slower speed can be understantable.
 ![alt](https://github.com/user-attachments/assets/cafe4974-2aa6-41ef-b34a-409f27483808)

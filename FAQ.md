@@ -14,11 +14,11 @@ There are changes on paintable & buoyancy surfaces and few voxel physics shapes 
 Yes, it is possible, and it will not lose the additional paint options provided by the mod. After building and saving your vehicle with the mod enabled, load a non-modded save (no need to relaunch the game), then upload the vehicle to the Steam Workshop.
 
 ### Why aren’t the new paintable surfaces a separate mod?
-Some components with the new paintable surfaces also include regular surfaces (such as basic blocks), which required modifications to their definition files. Features like hat (NPC) selection for passenger seats and beds also required definition file changes. Similarly, Lex Physica involves mass adjustments in these same definition files. As a result, separating these into different mods would make them incompatible with each other.
+Some components with the new paintable surfaces also include regular surfaces (such as basic blocks), which required modifications to their definition files. Features like hat (NPC) selection for passenger seats and beds also required definition file changes. Similarly, this mod involves mass adjustments in these same definition files. As a result, separating these into different mods would make them incompatible with each other.
 
 ### Are there modding limitations that restrict how certain aspects can be modified?
 Yes, there are certain limitations and I tried to workaround them:
-- Jet engines can't be nerfed unlike propellers. So, [air drag with high speed threshold](https://github.com/Thales546/LexPhysica/wiki/Game-Constants#air-drag-with-high-speed-threshold) is kept although at less severity.
+- Jet engines can't be nerfed unlike propellers. So, [air drag with high speed threshold](https://github.com/Thales546/rambo-stormworks/wiki/Game-Constants:-Buoyancy,-Water-and-Air-Drag#air-drag-with-high-speed-threshold) is kept although at less severity.
 - Water jet can't be nerfed, making it advantageous than water propellers which are nerfed by 35 percent.
 - Increasing the mass of Wheels and Tank Drive Wheels directly affects their acceleration, so their mass could not be increased as much as desired.
 - The mass of fluid in custom tanks is always double the mass of the same fluid in the sea. Although this is a limitation, it is most likely the requirement for sinking mechanic due to thick block size. I have no complaints here.

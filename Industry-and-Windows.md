@@ -15,6 +15,7 @@ Most components in this category have their mass increased except Oil Rig (TODO)
 - **Steam Piston (Medium)**: 120 to 1500
 - **Steam Piston (Large)**: 300 to 3750
 - **Steam Turbine**: 500 to 6000
+- **Water Extractor**: 20 to 400
 
 ## Windows
 Mass of windows seems right, no change needed. There is only a minor change to **Window Corner Full 3x3** to improve the visibility of the cockpit instruments by removing certain attachment surfaces.

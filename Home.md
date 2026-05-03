@@ -1,6 +1,6 @@
 ## Welcome to the R.A.M.B.O. wiki!
 
-**R.A.M.B.O.** - **R**ealistic **A**erodynamics, **M**ass & **B**uoyancy **O**verhaul is a mod for Stormworks which improves buoyancy and aerodynamics, rebalances component mass and thrust, adds new paintable surfaces and more.
+**R.A.M.B.O.** (**R**ealistic **A**erodynamics, **M**ass & **B**uoyancy **O**verhaul) is a mod for Stormworks which improves buoyancy and aerodynamics, rebalances component mass and thrust, adds new paintable surfaces and more.
 
 - Get [R.A.M.B.O.](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) (It is currently work in progress.)
 - Join [Discord](https://discord.gg/DSMWtpKgYH)

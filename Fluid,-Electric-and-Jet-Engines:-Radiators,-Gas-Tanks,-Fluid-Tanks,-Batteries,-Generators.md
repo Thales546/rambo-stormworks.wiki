@@ -26,6 +26,7 @@ Some other components in fluid category have their mass changed in favor of real
 - **Cryo Cooler**: 4 to 40
 - **Desalinator**: 5 to 60
 - **Hydrogen Electrolyser**: 16 to 160
+- **Hydrogen Fuel Cell**: 50 to 320
 - **Air Scoop Intake 1x1**: 1 to 4
 - **Fluid Jet**: 10 to 1000 (added buoyancy surfaces)
 - **Fluid Slot Port**: 12 to 5

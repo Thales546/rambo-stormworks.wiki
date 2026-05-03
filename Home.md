@@ -1,8 +1,8 @@
-## Welcome to the Lex Physica wiki!
+## Welcome to the R.A.M.B.O. - Realistic Aerodynamics, Mass & Buoyancy Overhaul wiki!
 
-Lex Physica is a physics overhaul mod for Stormworks which improves buoyancy and aerodynamics, rebalances component mass and thrust, adds new paintable surfaces and more.
+R.A.M.B.O. is a mod for Stormworks which improves buoyancy and aerodynamics, rebalances component mass and thrust, adds new paintable surfaces and more.
 
-- Get [Lex Physica](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) (It is currently work in progress.)
+- Get [R.A.M.B.O.](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) (It is currently work in progress.)
 - Join [Discord](https://discord.gg/DSMWtpKgYH)
 - Create [Issues](https://github.com/Thales546/StormworksPhysicsOverhaul/issues) for feedback and suggestions
 ***

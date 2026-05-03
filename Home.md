@@ -4,7 +4,7 @@ R.A.M.B.O. - Realistic Aerodynamics, Mass & Buoyancy Overhaul is a mod for Storm
 
 - Get [R.A.M.B.O.](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) (It is currently work in progress.)
 - Join [Discord](https://discord.gg/DSMWtpKgYH)
-- Create [Issues](https://github.com/Thales546/StormworksPhysicsOverhaul/issues) for feedback and suggestions
+- Create [Issues](https://github.com/Thales546/rambo-stormworks/issues) for feedback and suggestions
 ***
 ## Key Highlights
 - 5 to ten 10 higher buoyancy and fluid mass in enclosed volumes

@@ -20,17 +20,8 @@ Although 0.5 mass/L represents only half of real-world water density, most vehic
 
 <img src="https://github.com/user-attachments/assets/165bdbeb-7c64-4eca-a638-5a8c60f3639c" align="right" width="200" />
 
-Water drag is currently same as before. However increased buoyancy allows water vehicles to have a shorter draft, which reduces drag. Additionally, filling the interiors of basic blocks (except 1×1s which are already filled) with buoyancy surfaces significantly lowers drag. Water propellers are nerfed by %35 in combination with significantly increased mass of vehicles.
+Increased buoyancy allows water vehicles to have a shorter draft, which also reduces drag. Additionally, filling the interiors of basic blocks (except 1×1s which are already filled) with buoyancy surfaces significantly lowers drag. Water propellers are nerfed by %35 in combination with significantly increased mass of vehicles.
 
-### Air drag with pressure/suction
+<img alt="HydrodynamicsComparison" src="https://github.com/user-attachments/assets/d20feb8e-43eb-4f87-a68e-f97237e5f622" />
 
-Air drag that is affecting buoyancy surfaces is increased. This means vehicle shape is far more important for keeping air drag low. Sealed interiors also benefit from this change.
-
-This is the result of hundreds of test flights with various aerodynamic constants and aircrafts. The aircraft below can be downloaded from Steam workshop. As you can see in the image below, aerodynamic shape does not improve speed with the stock settings. With the modded settings, however, aerodynamic shape does improve speed. Both the front and rear nose cones are now important (thanks to PenguinO for suggesting rear aerodynamics). The tests were conducted during level flight. Frontal shape has bigger impact than rear shape.
-![alt](https://github.com/user-attachments/assets/c975a306-826e-44e6-8e22-c8e20bb0c026)
-
-### Air drag with high speed threshold
-In stock settings, there is also another aerodynamic drag constant which activates at 50m/s and adds additive drag. This threshold in this mod has been increased to 150 m/s and its effect has been reduced significantly. Its role is now to prevent jet aircraft from reaching too high speeds. Since propeller efficiency can be reduced but jet engine thrust cannot be nerfed (as far as I know), this approach is used instead. If you know a way to nerf it let me know.
-
-### Gliding
-In real world glide ratio of Cessna 172 is 9:1. This means that it can fly 9 meters while losing 1 meter of altitude without engine power. In Stormworks glide ratio of a 3:1 is good ratio if the aircraft is made with sealed interior and has sufficient wing components and without too many xml-edited blocks or sub-bodies. This mod is not able to improve gliding.
+Overall water drag is now lower, and shape becomes more important to reduce water drag. Both the front and rear shapes are important, but the rear shape has a greater influence. Same vehicle can achieve similar or even higher speeds with less thrust. Tests were conducted while completely submerged. Vehicle mass and water density were equal in both the stock and modded tests above.

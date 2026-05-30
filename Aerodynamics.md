@@ -1,12 +1,13 @@
 ### Air drag with pressure/suction
 
-Air drag that is affecting buoyancy surfaces is increased. This means vehicle shape is far more important for keeping air drag low. Sealed interiors also benefit from this change.
+<img alt="AirDragGraph" src="https://github.com/user-attachments/assets/112cccb1-4f30-474e-a05a-bcd17b90482f" />
 
-This is the result of hundreds of test flights with various aerodynamic constants and aircrafts. The aircraft below can be downloaded from Steam workshop. As you can see in the image below, aerodynamic shape does not improve speed with the stock settings. With the modded settings, however, aerodynamic shape does improve speed. Both the front and rear nose cones are now important (thanks to PenguinO for suggesting rear aerodynamics). The tests were conducted during level flight. Frontal shape has bigger impact than rear shape.
-![alt](https://github.com/user-attachments/assets/c975a306-826e-44e6-8e22-c8e20bb0c026)
+Stock air drag is heavily dominated by **high-speed drag**, which is largely independent of vehicle shape.
 
-### Air drag with high speed threshold
-In stock settings, there is also another aerodynamic drag constant which activates at 50m/s and adds additive drag. This threshold in this mod has been increased to 150 m/s and its effect has been reduced significantly. Its role is now to prevent jet aircraft from reaching too high speeds. Since propeller efficiency can be reduced but jet engine thrust cannot be nerfed (as far as I know), this approach is used instead. If you know a way to nerf it let me know.
+R.A.M.B.O. makes vehicle shape much more important by increasing **quadratic drag** by 800%. **Linear drag** has been removed, as it is unnecessary. **High-speed drag** has been retained to limit the extreme thrust produced by jet engines, which cannot currently be nerfed. However, its effect has been reduced and shifted toward the transonic speed range.
 
-### Gliding
-In real world glide ratio of Cessna 172 is 9:1. This means that it can fly 9 meters while losing 1 meter of altitude without engine power. In Stormworks glide ratio of a 3:1 is good ratio if the aircraft is made with sealed interior and has sufficient wing components and without too many xml-edited blocks or sub-bodies. This mod is not able to improve gliding.
+Although the mod reduces air drag, the values still need to remain considerably higher than their real-world counterparts because propeller and jet thrust efficiency does not decrease with speed. Until the LUA component impulse function is updated to apply forces at the **component's location** rather than the vehicle's center of mass, this limitation cannot be properly addressed. This issue is also one of the reasons gliding performance remains poor.
+
+<img alt="AerodynamicComparison" src="https://github.com/user-attachments/assets/e6047307-b9e2-4d42-a717-7dcdf569632d" />
+
+Overall air drag is now lower and aerodynamic shape plays a much greater role in reducing air drag. Beyond 990 km/h (transonic speeds), shape-independent drag begins to take effect, causing the benefits of aerodynamic shaping to diminish slightly. Both the front and rear shapes (thanks to PenguinO for suggesting rear aerodynamics) are important, but the front shape has a greater impact on air drag reduction.

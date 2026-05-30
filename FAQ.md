@@ -18,7 +18,7 @@ Some components with the new paintable surfaces also include regular surfaces (s
 
 ### Are there modding limitations that restrict how certain aspects can be modified?
 Yes, there are certain limitations and I tried to workaround them:
-- Jet engines can't be nerfed unlike propellers. So, [air drag with high speed threshold](https://github.com/Thales546/rambo-stormworks/wiki/Game-Constants:-Buoyancy,-Water-and-Air-Drag#air-drag-with-high-speed-threshold) is kept although at less severity.
+- Jet engines can't be nerfed unlike propellers. So, [high-speed drag](https://github.com/Thales546/rambo-stormworks/wiki/Aerodynamics) is kept although at less severity.
 - Water jet can't be nerfed, making it advantageous than water propellers which are nerfed by 35 percent.
 - Increasing the mass of Wheels and Tank Drive Wheels directly affects their acceleration, so their mass could not be increased as much as desired.
 - The mass of fluid in custom tanks is always double the mass of the same fluid in the sea. Although this is a limitation, it is most likely the requirement for sinking mechanic due to thick block size. I have no complaints here.

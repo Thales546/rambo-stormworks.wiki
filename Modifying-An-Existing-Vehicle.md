@@ -31,7 +31,7 @@ The effective surface area of wings, control surfaces, and fins has been increas
 The center of mass may shift as a result of the component mass rebalance (heavy engine components). Also, because of five times heavier fuel in custom tanks, wet center of mass may be significantly far away from dry center of mass. Ideally, the wet and dry centers of mass should be close to each other.
 
 ### Vehicle shape and sealing
-Because vehicle shape now plays a bigger role in drag reduction, vehicles with sealed interiors and few or no XML-edited shapes benefit the most. Aerodynamic nose cone makes no difference with stock aerodynamics but makes big difference with this mod.
+Because vehicle shape now plays a bigger role in drag reduction, vehicles with sealed interiors and few or no XML-edited shapes benefit the most. Aerodynamic nose cone makes little difference with stock aerodynamics but makes big difference with this mod.
 
 ### Buoyancy surface changes
 Buoyancy surface changes may affect the enclosed volumes in these cases:

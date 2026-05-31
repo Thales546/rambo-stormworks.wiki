@@ -25,4 +25,4 @@ Increased buoyancy allows water vehicles to have a shorter draft, which also red
 
 <img alt="HydrodynamicsComparison" src="https://github.com/user-attachments/assets/d20feb8e-43eb-4f87-a68e-f97237e5f622" />
 
-Overall water drag is now lower, and shape becomes more important to reduce water drag. Both the front and rear shapes are important, but the rear shape has a greater influence. Same vehicle can achieve similar or even higher speeds with less thrust. Tests were conducted while completely submerged. Vehicle mass and water density were equal in both the stock and modded tests above.
+Overall water drag is now lower, and shape becomes more important to reduce water drag. Both the front and rear shapes are important, but the **rear** shape has a greater influence. Same vehicle can achieve similar or even higher speeds with less thrust. Tests were conducted while completely submerged. Vehicle mass and water density were equal in both the stock and modded tests above.

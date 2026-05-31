@@ -1,6 +1,7 @@
 <img src="https://github.com/user-attachments/assets/1c0da4c6-d8a5-462c-8e06-d7cc44931663" align="right" width="500" />
 
 ### Stock buoyancy
+Here are few facts about stock buoyancy in Stormworks:
 - Water is 0.1 mass/L if the vehicle is lighter than 2000 mass.
 - Water is 0.05 mass/L if the vehicle is heavier than 23000 mass.
 - For vehicles in between, water density scales gradually between 0.05 and 0.1 mass/L.
@@ -12,7 +13,7 @@ Water density is now fixed at 0.5 mass/L, independent of vehicle mass, making bu
 
 You may ask why buoyancy is set to 0.5 mass/L instead of the realistic 1 mass/L. The reason is that fluids in enclosed volumes always have double the density of seawater in the game, and I could not find a way to make them equal.
 
-Although 0.5 mass/L represents only half of real-world water density, most vehicles are still significantly lighter than their real-life counterparts—even with the increased component mass. Additionally, having double fluid mass in enclosed volumes is essential for ship sinking behavior in Stormworks because of thick block volumes and lack of structural integrity.
+Although 0.5 mass/L represents only half of real-world water density, most vehicles are still lighter than their real-life counterparts—even with the increased component mass. Additionally, having double fluid mass in enclosed volumes is essential for ship sinking behavior in Stormworks because of thick block volumes and lack of structural integrity.
 
 <img src="https://github.com/user-attachments/assets/013e22c4-ddc2-4ae1-be21-d7b889ee25da"/>
 

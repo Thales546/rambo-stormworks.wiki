@@ -2,7 +2,7 @@
 
 **R.A.M.B.O.** (**R**ealistic **A**erodynamics, **M**ass & **B**uoyancy **O**verhaul) is a mod for **Stormworks: Build and Rescue** which improves hydrodynamics and aerodynamics, rebalances component mass and thrust, adds new paintable surfaces and more.
 
-- Get [R.A.M.B.O.](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) (Mostly complete but everything is still subject to change.)
+- Get [R.A.M.B.O.](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) (Mostly complete but **everything** is still subject to change.)
 - Join [Discord](https://discord.gg/DSMWtpKgYH)
 - Create [Issues](https://github.com/Thales546/rambo-stormworks/issues) for feedback and suggestions
 ***

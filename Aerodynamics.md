@@ -8,6 +8,6 @@ R.A.M.B.O. makes vehicle shape much more important by increasing **quadratic dra
 
 Although the mod reduces air drag, the values still need to remain considerably higher than their real-world counterparts because propeller and jet thrust efficiency does not decrease with speed. Until the LUA component impulse function is updated to apply forces at the **component's location** rather than the vehicle's center of mass, this limitation cannot be properly addressed. This issue is also one of the reasons gliding performance remains poor.
 
-<img alt="AerodynamicComparison" src="https://github.com/user-attachments/assets/e6047307-b9e2-4d42-a717-7dcdf569632d" />
+<img alt="AerodynamicComparison" src="https://github.com/user-attachments/assets/fad14fcd-3029-4d52-986a-3e61dee54840" />
 
 Overall air drag is now lower and aerodynamic shape plays a much greater role in reducing air drag. Beyond 990 km/h (transonic speeds), shape-independent drag begins to take effect, causing the benefits of aerodynamic shaping to diminish slightly. Both the front and rear shapes (thanks to PenguinO for suggesting rear aerodynamics) are important, but the front shape has a greater impact on air drag reduction.

@@ -5,6 +5,8 @@
 - Get [R.A.M.B.O.](https://steamcommunity.com/id/thales_/myworkshopfiles/?appid=573090) (Mostly complete but **everything** is still subject to change.)
 - Join [Discord](https://discord.gg/DSMWtpKgYH)
 - Create [Issues](https://github.com/Thales546/rambo-stormworks/issues) for feedback and suggestions
+- [Installation Instructions](https://github.com/Thales546/rambo-stormworks/wiki/Basic-Setup-for-the-Mod)
+
 ***
 ## Key Highlights
 - 5 to 10x higher **buoyancy** and fluid mass in enclosed volumes

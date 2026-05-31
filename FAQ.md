@@ -33,6 +33,9 @@ Stock vehicles are usually overpowered unless they deliberately built with modes
 ### Is my old mod (Aviation Parts and Block Overhaul) compatible with this one, and why hasn’t it been updated?
 Even though it is technically compatible, it does not share the same philosophy, as it was not possible to modify the game’s physics at the time it was made. In the future, I may take pieces from it, update and re-upload them separately as windows, square pyramids, wings & control surfaces, and so on.
 
+### Is there any other change which is not documented anywhere else?
+Wind sound volume at high altitudes has been reduced.
+
 ### Recommended mods
 - [Frustum aka Square Pyramids](https://steamcommunity.com/sharedfiles/filedetails/?id=3657682402)
 

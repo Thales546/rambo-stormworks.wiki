@@ -5,5 +5,5 @@
 5. Enable the **R.A.M.B.O.** mod, then click **Back**
 6. After selecting other settings for your game, click **Confirm**
 7. **Save** your game
-8. **The most important step to remember**: Load the saved game **TWICE** each time you launch Stormworks. Otherwise, modded physics **will not load**, even though components will still receive their modded features.
+8. **THE MOST IMPORTANT STEP TO REMEMBER**: Load the saved game **TWICE** each time you launch Stormworks. Otherwise, modded physics **will not load**, even though components will still receive their modded features.
 9. To go back to stock physics, you need to **exit** and launch Stormworks again.

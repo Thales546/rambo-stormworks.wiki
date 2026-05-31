@@ -11,12 +11,12 @@
 - Component **mass** rebalance; significantly heavier engine components, weapons, seats, fuel; lighter basic blocks, etc.
 - Nerfed propulsion, more realistic **thrust-to-weight** ratios
 - Higher airspeed is achievable with less **propulsion**.
-- **Aerodynamic** shape is far more important for drag reduction.
+- **Shape** is significantly more important for reducing drag in both air and water.
 - Basic building blocks and a few dozen other components have better buoyancy (aerodynamic) **surfaces** which reflect their shape.
 - No new components but stock components are modified with **compatibility** in mind. You can load and run your stock vehicles without voxel or logic mismatch.
 - **Cosmetic changes**:
   - New **paintable** surfaces for lots of components such as weapons, control surfaces and engine components,
   - **Editor-only** arrows or indicators for some components such as impeller pumps and catalytic converter,
-  - Fixed many **texture z-fighting** by shrinking meshes very slightly (especially for XML-edits),
+  - Fixed many **texture z-fighting** by shrinking meshes very slightly (especially useful for XML-edits),
   - Static **NPC**s on passenger seats/beds via Hat selection,
-  - A few **sound** and volume changes.
+  - A few **sound** and sound volume changes.

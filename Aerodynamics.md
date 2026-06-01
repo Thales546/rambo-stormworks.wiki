@@ -11,3 +11,5 @@ Although the mod reduces air drag, the values still need to remain considerably 
 <img alt="AerodynamicComparison" src="https://github.com/user-attachments/assets/fad14fcd-3029-4d52-986a-3e61dee54840" />
 
 Overall air drag is now lower and aerodynamic shape plays a much greater role in reducing air drag. Beyond 990 km/h (transonic speeds), shape-independent drag begins to take effect, causing the benefits of aerodynamic shaping to diminish slightly. Both the front and rear shapes (thanks to PenguinO for suggesting rear aerodynamics) are important, but the **front** shape has a greater impact on air drag reduction.
+
+The stock aerodynamics model uses **suction** constants as forward forces, effectively acting as negative drag. While their impact is small due to the dominance of high-speed drag, this behavior is not physically realistic. In this mod, the suction constants have been inverted to create drag on rear-facing surfaces rather than producing a propulsive force.

@@ -22,3 +22,5 @@
   - Fixed many **texture z-fighting** by shrinking meshes very slightly (especially useful for XML-edits),
   - Static **NPC**s on passenger seats/beds via Hat selection,
   - A few **sound** and sound volume changes.
+
+<img width="512" height="512" alt="THUMBNAIL" src="https://github.com/user-attachments/assets/07d847a3-22f2-451e-9c83-cdd82a616e3a" />

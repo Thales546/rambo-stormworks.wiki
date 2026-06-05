@@ -22,4 +22,4 @@
 - [**Basic Setup for the Mod**](https://github.com/Thales546/rambo-stormworks/wiki/Basic-Setup-for-the-Mod)
 - [**Modifying An Existing Vehicle**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Modifying-An-Existing-Vehicle)
 - [**General Vehicle Building Tips**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/General-Vehicle-Building-Tips)
-- **TODO:** [**Preset Vehicles**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Preset-Vehicles)
+- [**Preset Vehicles**](https://github.com/Thales546/StormworksPhysicsOverhaul/wiki/Preset-Vehicles)

@@ -20,3 +20,6 @@ Wheel coaster is often favourite wheel for aircrafts but lack of steering forces
 
 ### Flywheel
 Flywheel is often not required but sometimes necessary for large modular engines to run properly.
+
+### Control Fins vs Control Surfaces
+Control Fins and Control Surfaces have same functionality that works on both air and water. But for some reason control fins have a lot better control authority at high speeds (transonic and supersonic). I haven't tested that but it may be because of the control surfaces' default aligment (similar to why piston suspension does not work like suspension because of its alignment). Even if my guess is true, I can't change the alignment of control surfaces because that would break the compatibility feature of this mod. So, prefer control fins for high speed aircraft.

@@ -33,7 +33,7 @@ Autocannon belts do not hold ammo while the bigger cannon belts hold ammo. That 
 - **Machine Gun Ammo Box**: 5 (no change) (hidden mass: 2.5)
 - **Machine Gun Ammo Box (Large)**: 20 (no change)
 - **Autocannon Ammo Drum (Small)**: 10 to 80 (hidden mass: 5 if loaded with light autocannon, less for others)
-- **Autocannon Ammo Drum (Medium)**: 20 to 190 (hidden mass: 10 if loaded with light autocannon, less for others)
+- **Autocannon Ammo Drum (Medium)**: 20 to 190 (hidden mass: 10 if loaded with light autocannon, less for others), also ammo capacity is increased from 200 to 250
 - **Autocannon Ammo Drum (Large)**: 40 to 370 (hidden mass: 25 if loaded with light autocannon, less for others)
 
 Also buoyancy surfaces are added to Ammo Drums which creates drag and buoyancy.

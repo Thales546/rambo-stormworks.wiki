@@ -44,3 +44,6 @@ Buoyancy surface changes may affect the enclosed volumes in these cases:
 
 ### Paint
 There are new paint options for a lot of components. As a result some surfaces of those components may appear white or other color. Thus, you may need to paint those.
+
+### Step by step modifying the stock Goose
+Here: https://steamcommunity.com/sharedfiles/filedetails/?id=3750043615

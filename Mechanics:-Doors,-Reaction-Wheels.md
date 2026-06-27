@@ -16,7 +16,7 @@ Doors and custom door parts have their mass updated. Especially custom door part
 Mass and force of reaction wheels are increased. Mass of Clutch and Hardpoint Connector Attachments (which contains tiny internal battery) are also increased to more realistic values while piston suspension mass is lowered.
 
 - **Reaction Wheel (Small)**: 2 to 5
-- **Reaction Wheel (Medium)**: 15 to 36
+- **Reaction Wheel (Medium)**: 15 to 36 (buoyancy surfaces added based on shape)
 - **Reaction Wheel (Large)**: 80 to 320 (missing buoyancy surfaces are added)
 - **Hardpoint Connector Body**: 2 (no change) (mesh is shrinked very slightly to avoid texture z-fighting)
 - **Hardpoint Connector Attachment (also Round variant)**: 2 to 5

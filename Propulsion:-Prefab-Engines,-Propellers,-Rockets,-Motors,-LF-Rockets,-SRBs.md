@@ -43,4 +43,24 @@ Take note that Solid Rocket fuel have also hidden 1 mass per 15000 fuel.
 Their mass are quadrupled and sound gain increased.
 
 ### Train Wheels
-There are no changes to train wheels yet. They have a hidden 1000 mass.
+Mass of **Train Wheels** are increased to realistic levels. Keep in mind that all train wheels have additional hidden 1000 mass except **Train Wheel Drive Pistons**.
+- **Train Wheel Assembly Classic**: 400 to 4200
+- **Train Wheel Assembly Flanged A**: 200 to 500
+- **Train Wheel Assembly Flanged B**: 200 to 500
+- **Train Wheel Assembly Flanged C**: 200 to 500
+- **Train Wheel Assembly Flanged D**: 200 to 500
+- **Train Wheel Assembly Medium**: 200 to 1800
+- **Train Wheel Assembly Steam Large A**: 400 to 3000
+- **Train Wheel Assembly Steam Large B**: 400 to 3000
+- **Train Wheel Assembly Steam Medium A**: 200 to 1800
+- **Train Wheel Assembly Steam Medium B**: 200 to 1800
+- **Train Wheel Assembly Steam Small A**: 200 to 1000
+- **Train Wheel Assembly Steam Small B**: 200 to 1000
+- **Train Wheel Assembly Small**: 200 to 1000
+- **Train Wheel Assembly x1**: 200 to 1800
+- **Train Wheel Assembly x1 Small**: 200 to 1000
+- **Train Wheel Assembly x2**: 350 to 4000
+- **Train Wheel Assembly x3**: 450 to 6000
+- **Train Wheel Drive Piston Small**: 300 to 1350
+- **Train Wheel Drive Piston Large**: 600 to 2700
+- **Train Wheel Drive Piston Medium**: 400 to 1800

@@ -8,7 +8,7 @@ Some of the mass changes are to give an example:
 - **Landing Float**: 1 to 10
 - **Mineral Drill**: 110 to 600
 - **Vehicle Parachute**: 5 to 40
-- **Sail Anchor**: 3 to 10 (Sails are 4 mass no matter the size)
+- **Sail Anchor**: 3 to 10 (A sail is 80 mass no matter the size)
 - **Siren**: 5 to 50
 - **Sonar Noisemaker**: 1 to 5
 - **Mounted End-Effector**: 10 to 3

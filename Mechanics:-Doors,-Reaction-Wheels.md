@@ -29,4 +29,4 @@ Sound range and gain are increased for some components in this category: Linear 
 
 Pneumatic Pison and Piston Suspension are now paintable and their mesh is shrinked very slightly to avoid texture z-fighting.
 
-
+Additionally, mass of Mag All is increased from 5 to 20 to make it able to sink in water which has higher buoyancy with the mod.

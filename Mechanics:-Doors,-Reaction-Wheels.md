@@ -1,3 +1,21 @@
+Max motor force of multibody components is increased by **x5** to compensate increased mass in general:
+
+- Linear Track Base
+- Compact Linear Track Base
+- Pneumatic Piston
+- Compact Robotic Pivot
+- Compact Velocity Pivot
+- Robotic Door Hinge
+- Robotic Hinge
+- Robotic Pivot (Power)
+- Robotic Pivot (Fluid)
+- Turret Ring (Large)
+- Turret Ring (Medium)
+- Turret Ring (Small)
+- Velocity Pivot (Fluid)
+- Velocity Pivot (Power)
+- Velocity Pivot
+
 Doors and custom door parts have their mass updated. Especially custom door parts are now lighter. Take note that doors have **hidden mass of 10**.
 
 - **Sliding Door (Manual and Electric)**: 20 to 15 (25 with hidden mass included)

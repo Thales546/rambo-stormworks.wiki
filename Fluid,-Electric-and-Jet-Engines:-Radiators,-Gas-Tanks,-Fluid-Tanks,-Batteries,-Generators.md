@@ -7,10 +7,10 @@ The mass of radiators has been increased to more realistic levels, while heat ex
 
 ### Gas Tanks
 Gas mass in prefab gas tanks is 0.1 kg/L, but gas mass in custom gas tanks is 0.2 kg/L. Thus to keep them on par with custom gas tanks, their mass are increased:
-- **Gas Tank (Small)**: 2 to 11
+- **Gas Tank (Small)**: 2 to 12
 - **Gas Tank (Medium)**: 5 to 26
-- **Gas Tank (Large)**: 12 to 226
-- **Gas Tank (Huge)**: 22 to 784
+- **Gas Tank (Large)**: 12 to 150
+- **Gas Tank (Huge)**: 22 to 466
 
 Note: In the past, gas mass in custom tanks had no mass.
 

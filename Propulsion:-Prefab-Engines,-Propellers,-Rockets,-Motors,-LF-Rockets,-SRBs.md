@@ -21,9 +21,7 @@ Their mass are increased as well and air propellers' sound range is increased by
 ### Liquid Fuel Rockets
 The Small LF Rocket originally had a mass of 40 and produced 6300 units of thrust (approximately 100 thrust per voxel). This resulted in an excessively high thrust-to-weight ratio (TWR). To address this, the mass of LF rockets should be increased to approximately 300, 1000, and 2500 for the small, medium, and large variants, respectively.
 
-However, there is an additional issue with LF rocket fuel mass. These rockets use oxygen and hydrogen gas, but in custom tanks, these gases have no mass. In reality, rocket fuel typically accounts for more than half of a rocket’s total mass.
-
-As a workaround for the missing fuel mass, the mass of the rocket engines has been further increased to better approximate realistic performance.
+However, there is an additional issue with LF rocket engines. These engines use oxygen and hydrogen gas as propellant and burn rate of the propellant is too slow. As a comparison of similar thrust producing engines; burn rate is more than 30 times higher in Kerbal Space Program in terms of propellant mass. Thus the mass of the rocket engines has been further increased to better approximate realistic performance.
 
 Thrust (mass) to Weight (mass) ratios:
 - **Liquid Fuel Rocket (Small)**: 6300 / 2100 = 3

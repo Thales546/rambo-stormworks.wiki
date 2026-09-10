@@ -6,13 +6,13 @@ The mass of radiators has been increased to more realistic levels, while heat ex
 - **Fluid Heat Radiator 5x5 (Electric)**: 25 to 113
 
 ### Gas Tanks
-Pressurized gas tanks need to be heavy to withstand internal pressure. Thus, the mass of prefab gas tanks has been increased to more realistic levels. The mass of the gas they contain is the same as prefab fluid tanks at 0.1 mass per liter, which is close to the real-world mass of gas at around 60 atm. Mass of gas tanks are:
-- **Gas Tank (Small)**: 2 to 12
-- **Gas Tank (Medium)**: 5 to 23
-- **Gas Tank (Large)**: 12 to 165
-- **Gas Tank (Huge)**: 22 to 480
+Gas mass in prefab gas tanks is 0.1 kg/L, but gas mass in custom gas tanks is 0.2 kg/L. Thus to keep them on par with custom gas tanks, their mass are increased:
+- **Gas Tank (Small)**: 2 to 11
+- **Gas Tank (Medium)**: 5 to 26
+- **Gas Tank (Large)**: 12 to 226
+- **Gas Tank (Huge)**: 22 to 784
 
-Gas mass in custom tanks have no mass and currently not possible to mod.
+Note: In the past, gas mass in custom tanks had no mass.
 
 ### Fluid Tanks
 Fluid mass in **prefab fluid tanks** is only 0.1 mass per liter and it can not change. Fluid mass in **custom fluid tanks** is 1 mass per liter with this mod. To make both tanks consistent, the mass of prefab fluid tanks has been increased to bring them in line with custom fluid tanks. Mass of fluid tanks are:
